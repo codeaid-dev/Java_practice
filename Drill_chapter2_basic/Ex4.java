@@ -1,8 +1,7 @@
 void main() {
-  IO.print("1.5リットルのペットボトルの本数 >>");
-  String in = IO.readln();
+  String in = IO.readln("1.5リットルのペットボトルの本数 >>");
   int num = Integer.parseInt(in);
-  System.out.println("1リットルのペットボトルは"+((int)(num*1.5))+"本です");
+  IO.println("1リットルのペットボトルは"+((int)(num*1.5))+"本です");
 }
 
 // public class Ex4 {
