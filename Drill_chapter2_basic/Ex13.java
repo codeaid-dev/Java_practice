@@ -4,6 +4,6 @@ public class Ex13 {
     int A = total/3+total%3;
     int B = total/3;
     int C = total/3;
-    System.out.println("Aさんは"+A+"円、Bさんは"+B+"円、Cさんは"+C+"円支払いました");    
+    IO.println("Aさんは"+A+"円、Bさんは"+B+"円、Cさんは"+C+"円支払いました");    
   }
 }
