@@ -1,9 +1,5 @@
-public class Ex19 {
-  public static void main(String[] args) {
-    IO.print("予算 >>");
-    int N = new java.util.Scanner(System.in).nextInt();
-    IO.print("人数 >>");
-    int M = new java.util.Scanner(System.in).nextInt();
-    IO.println("お年玉は"+(N / (M*1000)) * 1000+"円");
-  }
+void main() {
+  int N = Integer.parseInt(IO.readln("予算 >>"));
+  int M = Integer.parseInt(IO.readln("人数 >>"));
+  IO.println("お年玉は"+(N / (M*1000)) * 1000+"円");
 }

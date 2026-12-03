@@ -1,7 +1,5 @@
-public class Ex15 {
-  public static void main(String[] args) {
-    IO.print("金額 >>");
-    int price = new java.util.Scanner(System.in).nextInt();
+void main() {
+    int price = Integer.parseInt(IO.readln("金額 >>"));
     IO.println("10000円札は"+price/10000+"枚");
     price -= price/10000*10000;
     IO.println("5000円札は"+price/5000+"枚");
@@ -19,5 +17,4 @@ public class Ex15 {
     IO.println("5円玉は"+price/5+"枚");
     price -= price/5*5;
     IO.println("1円玉は"+price+"枚");
-  }
 }
