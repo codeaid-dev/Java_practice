@@ -1,8 +1,7 @@
 public class Ex21 {
   public static void main(String[] args) {
-    System.out.print("入力 >>");
+    IO.print("入力 >>");
     int num = new java.util.Scanner(System.in).nextInt();
-//    int num = new java.util.Scanner(System.in, "Shift-JIS").nextInt(); //for Windows
-    System.out.println(num+"番目の偶数は"+(num*2-2));
+    IO.println(num+"番目の偶数は"+(num*2-2));
   }
 }
