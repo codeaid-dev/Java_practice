@@ -1,18 +1,16 @@
-public class Ex9 {
-  public static void main(String[] args) {
-    int[][] scores = {
-        {70, 125, 5},
-        {214, 7, 85}
-    };
-    String result = "";
-    for (int i = 0; i < scores.length; i++) {
-      for (int j = 0; j < scores[i].length; j++) {
-        result += scores[i][j] + "\t";
-        // System.out.print(scores[i][j] + "\t");
-      }
-      result += "\n";
-      // System.out.println();
+void main() {
+  int[][] scores = {
+      {70, 125, 5},
+      {214, 7, 85}
+  };
+  String result = "";
+  for (int i = 0; i < scores.length; i++) {
+    for (int j = 0; j < scores[i].length; j++) {
+      result += scores[i][j] + "\t";
+      // IO.print(scores[i][j] + "\t");
     }
-    System.out.println(result.trim());
+    result += "\n";
+    // IO.println();
   }
+  IO.println(result.trim());
 }

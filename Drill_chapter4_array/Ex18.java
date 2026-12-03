@@ -1,9 +1,11 @@
-public class Ex18 {
-  public static void main(String[] args) {
-    String[] seasons = {"冬", "春", "夏", "秋"};
-    System.out.print("1~12で月を入力>>");
-    int month = new java.util.Scanner(System.in).nextInt();
-//    int month = new java.util.Scanner(System.in, "Shift-JIS").nextInt(); //for Windows
-    System.out.println(month+"月は、"+seasons[month/3%4]+"です");
+void main() {
+  String[] seasons = {"春", "夏", "秋", "冬"};
+  String[] months = {"3,4,5月", "6,7,8月", "9,10,11月", "1,2,12月"};
+  String text = IO.readln("季節を入力>>");
+  for (int i=0; i<seasons.length; i++) {
+    if (seasons[i].equals(text)) {
+      IO.println(months[i]);
+      break;
+    }
   }
 }
