@@ -1,15 +1,13 @@
-public class Ex9 {
-  public static void main(String[] args) {
-    for (int i = 1; i <= 30; i++) {
-      if (i % 3 == 0 && i % 5 == 0) {
-        System.out.print("FizzBuzz ");
-      } else if (i % 3 == 0) {
-        System.out.print("Fizz ");
-      } else if (i % 5 == 0) {
-        System.out.print("Buzz ");
-      } else {
-        System.out.print(i + " ");
-      }
+void main() {
+  for (int i = 1; i <= 30; i++) {
+    if (i % 3 == 0 && i % 5 == 0) {
+      IO.print("FizzBuzz ");
+    } else if (i % 3 == 0) {
+      IO.print("Fizz ");
+    } else if (i % 5 == 0) {
+      IO.print("Buzz ");
+    } else {
+      IO.print(i + " ");
     }
   }
 }

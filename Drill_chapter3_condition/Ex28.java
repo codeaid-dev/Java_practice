@@ -1,12 +1,7 @@
-import java.util.Scanner;
-
-public class Ex28 {
-  public static void main(String[] args) {
-    System.out.print("入力 >>");
-    int num = new Scanner(System.in).nextInt();
-//    int num = new Scanner(System.in, "Shift-JIS").nextInt(); //for Windows
-    for (int i = 0; i < num; i++) {
-      System.out.print(i % 10);
-    }
+void main() {
+  int num = Integer.parseInt(IO.readln("入力 >>"));
+  for (int i = 0; i < num; i++) {
+    IO.print(i % 10);
   }
+  IO.println();
 }
