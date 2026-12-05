@@ -1,5 +1,5 @@
 public class Main {
-  public static void main(String[] args) {
+  void main() {
     Car car = new Car();
     car.fuel = 50;
     car.run(100);

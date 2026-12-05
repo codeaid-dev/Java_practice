@@ -9,6 +9,6 @@ public class Person {
     this.name = "名無し";
   }
   public void showName() {
-    System.out.println("名前：" + this.name);
+    IO.println("名前：" + this.name);
   }
 }

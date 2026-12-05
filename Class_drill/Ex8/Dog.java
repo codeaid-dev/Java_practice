@@ -34,17 +34,17 @@ public class Dog {
   }
   public void addTrick(String trick) {
     for (int i = 0; i < tricks.length; i++) {
-        if (tricks[i] == null) {
-            tricks[i] = trick;
-            break;
-        }
+      if (tricks[i] == null) {
+        tricks[i] = trick;
+        break;
+      }
     }
   }
   public void showTricks() {
     for (String trick : tricks) {
-        if (trick != null) {
-            System.out.println(trick);
-        }
+      if (trick != null) {
+        System.out.println(trick);
+      }
     }
 }
   public static void main(String[] args) {

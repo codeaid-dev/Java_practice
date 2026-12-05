@@ -1,14 +1,14 @@
 public class Main {
   public static void main(String[] args) {
     DogShelter ds = new DogShelter();
-    Dog d1 = new Dog("Jiro");
-    ds.addDog(d1);
-    Dog d2 = new Dog("Taro");
-    ds.addDog(d2);
-    Dog d3 = new Dog("Goro");
-    ds.addDog(d3);
-    Dog d4 = new Dog("Pochi");
-    ds.addDog(d4);
+    String[] dogs = {"Jiro", "Taro", "Goro", "Pochi"};
+    for (int i=0; i<dogs.length; i++) {
+      if (ds.addDog(new Dog(dogs[i]))) {
+        IO.println((i+1)+"匹目追加しました");
+      } else {
+        IO.println("シェルターが満員です");
+      }
+    }
     ds.allBark();
   }
 }

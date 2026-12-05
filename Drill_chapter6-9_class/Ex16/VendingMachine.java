@@ -17,10 +17,10 @@ public class VendingMachine {
   }
 
   public void displayStatus() {
-    System.out.println("*** 自動販売機の状態 ***");
-    System.out.println("商品名：" + name);
-    System.out.println("価格：" + price + "円");
-    System.out.println("在庫：" + stock);
-    System.out.println("売上金額：" + money + "円");
+    IO.println("*** 自動販売機の状態 ***");
+    IO.println("商品名：" + name);
+    IO.println("価格：" + price + "円");
+    IO.println("在庫：" + stock);
+    IO.println("売上金額：" + money + "円");
   }
 }

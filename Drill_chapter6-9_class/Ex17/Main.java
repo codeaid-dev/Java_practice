@@ -1,18 +1,18 @@
 public class Main {
-  public static void main(String[] args) {
+  void main() {
     VendingMachine vm = new VendingMachine("コーラ", 108);
     vm.displayStatus();
     for (int i = 0; i < 4; i++) {
-      System.out.println();
+      IO.println();
       int change = vm.buy(200);
-      System.out.println("お釣り：" + change + "円\n");
+      IO.println("お釣り：" + change + "円\n");
       vm.displayStatus();
     }
-    System.out.println();
+    IO.println();
     vm.addStock(1);
-    System.out.println();
+    IO.println();
     int change = vm.buy(200);
-    System.out.println("お釣り：" + change + "円\n");
+    IO.println("お釣り：" + change + "円\n");
     vm.displayStatus();
   }
 }

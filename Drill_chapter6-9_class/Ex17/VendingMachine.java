@@ -17,11 +17,11 @@ public class VendingMachine {
   }
 
   public void displayStatus() {
-    System.out.println("*** 自動販売機の状態 ***");
-    System.out.println("商品名：" + name);
-    System.out.println("価格：" + price + "円");
-    System.out.println("在庫：" + stock);
-    System.out.println("売上金額：" + money + "円");
+    IO.println("*** 自動販売機の状態 ***");
+    IO.println("商品名：" + name);
+    IO.println("価格：" + price + "円");
+    IO.println("在庫：" + stock);
+    IO.println("売上金額：" + money + "円");
   }
 
   public int buy(int payment) {
@@ -30,15 +30,15 @@ public class VendingMachine {
       change = payment - price;
       stock--;
       money += price;
-      System.out.println(payment + "円で商品を購入しました");
+      IO.println(payment + "円で商品を購入しました");
     } else {
-      System.out.println("購入できません");
+      IO.println("購入できません");
     }
     return change;
   }
 
   public void addStock(int amount) {
     stock += amount;
-    System.out.println(amount + "個の在庫を補充しました");
+    IO.println(amount + "個の在庫を補充しました");
   }
 }

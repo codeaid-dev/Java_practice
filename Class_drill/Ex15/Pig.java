@@ -4,9 +4,9 @@ public class Pig extends Animal{
   }
   @Override
   public void speak() {
-      System.out.println("ぶーぶー");
+    System.out.println("ぶーぶー");
   }
   public void sounds() {
-      System.out.println("ぶひー");
+    System.out.println("ぶひー");
   }
 }

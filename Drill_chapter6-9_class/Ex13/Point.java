@@ -9,10 +9,12 @@ public class Point {
     this.x = (int)x;
     this.y = (int)y;
   }
-  public static void main(String[] args) {
+  public Point() {} // mainメソッドを簡略化するとデフォルトコンストラクタが必要
+  // public  static void main(String[] args) {
+  void main() {
     Point p1 = new Point(4, 5);
     Point p2 = new Point(4.6, 5.6);
-    System.out.println("座標(x, y): (" + p1.x + ", " + p1.y + ")");
-    System.out.println("座標(x, y): (" + p2.x + ", " + p2.y + ")");
+    IO.println("座標(x, y): (" + p1.x + ", " + p1.y + ")");
+    IO.println("座標(x, y): (" + p2.x + ", " + p2.y + ")");
   }
 }
