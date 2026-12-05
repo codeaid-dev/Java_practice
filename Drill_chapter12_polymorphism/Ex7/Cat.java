@@ -1,5 +1,5 @@
 public class Cat extends Animal {
   void meow() {
-    System.out.println("にゃーにゃー");
+    IO.println("にゃーにゃー");
   }
 }

@@ -1,6 +1,6 @@
 public class LightOn implements Command {
   @Override
   public void execute() {
-    System.out.println("ライト点灯");
+    IO.println("ライト点灯");
   }
 }

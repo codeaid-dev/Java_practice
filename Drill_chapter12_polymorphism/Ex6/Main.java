@@ -1,5 +1,5 @@
 public class Main {
-  public static void main(String[] args) {
+  void main() {
     Switch mySwitch = new Switch();
     Command lightOn = new LightOn();
     Command lightOff = new LightOff();

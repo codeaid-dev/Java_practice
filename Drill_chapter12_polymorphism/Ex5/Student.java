@@ -8,6 +8,6 @@ class Student extends Person {
   @Override
   void display() {
     super.display();
-    System.out.println("学校：" + school);
+    IO.println("学校：" + school);
   }
 }

@@ -11,6 +11,6 @@ public class Person {
   }
 
   void display() {
-    System.out.println("名前：" + name + ", 年齢：" + age);
+    IO.println("名前：" + name + ", 年齢：" + age);
   }
 }
