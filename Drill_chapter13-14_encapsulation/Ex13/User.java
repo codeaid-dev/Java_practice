@@ -9,6 +9,6 @@ public class User {
   }
 
   public void showUserInfo() {
-    System.out.println("ID: " + id + ", Name: " + name);
+    IO.println("ID: " + id + ", Name: " + name);
   }
 }

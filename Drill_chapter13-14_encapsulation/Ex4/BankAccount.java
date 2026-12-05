@@ -8,7 +8,7 @@ public class BankAccount {
     if (amount > 0) {
       balance += amount;
     } else {
-      System.out.println("入金は正の数でなければなりません");
+      IO.println("入金は正の数でなければなりません");
     }
   }
 
@@ -16,7 +16,7 @@ public class BankAccount {
     if (amount > 0 && amount <= balance) {
       balance -= amount;
     } else {
-      System.out.println("預金が不足しているか、金額が無効です");
+      IO.println("預金が不足しているか、金額が無効です");
     }
   }
 }

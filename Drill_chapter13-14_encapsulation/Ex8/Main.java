@@ -1,5 +1,5 @@
 public class Main {
-  public static void main(String[] args) {
+  void main() {
 //    Counter.increment();
 //    Counter.increment();
 //    Counter.increment();
@@ -9,6 +9,6 @@ public class Main {
     c1.increment();
     c2.increment();
     c2.increment();
-    System.out.println(Counter.count);
+    IO.println(Counter.count);
   }
 }

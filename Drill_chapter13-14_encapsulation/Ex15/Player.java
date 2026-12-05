@@ -11,7 +11,7 @@ public class Player {
       players[playerCount] = this;
       playerCount++;
     } else {
-      System.out.println("プレイヤーの登録上限に達しました");
+      IO.println("プレイヤーの登録上限に達しました");
     }
   }
 

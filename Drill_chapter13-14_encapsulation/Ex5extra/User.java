@@ -10,7 +10,7 @@ public class User {
     if (isValidPassword(password) && username != null && username.length() != 0) {
       return new User(username, password);
     } else {
-      System.out.println("パスワードは8文字以上必要です");
+      IO.println("パスワードは8文字以上必要です");
       return null;
     }
   }

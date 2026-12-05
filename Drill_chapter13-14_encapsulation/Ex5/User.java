@@ -6,7 +6,7 @@ public class User {
     if (isValidPassword(password)) {
       this.password = password;
     } else {
-      System.out.println("パスワードは8文字以上必要です");
+      IO.println("パスワードは8文字以上必要です");
     }
   }
 
