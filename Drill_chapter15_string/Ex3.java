@@ -1,12 +1,6 @@
-public class Ex3 {
-  public static void main(String[] args) {
-    System.out.print("入力 >>");
-    String s = new java.util.Scanner(System.in).nextLine();
-//    String s = new java.util.Scanner(System.in, "Shift-JIS").nextLine(); //for Windows
-    System.out.print("オフセット >>");
-    int n = new java.util.Scanner(System.in).nextInt();
-//    int n = new java.util.Scanner(System.in, "Shift-JIS").nextInt(); //for Windows
-    System.out.println(s);
-    System.out.println(s.substring(n));
-  }
+void main() {
+  String s = IO.readln("入力 >>");
+  int n = Integer.parseInt(IO.readln("オフセット >>"));
+  IO.println(s);
+  IO.println(s.substring(n));
 }
