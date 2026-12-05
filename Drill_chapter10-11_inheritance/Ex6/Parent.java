@@ -1,5 +1,5 @@
 public class Parent {
   void display() {
-    System.out.println("親のdisplayメソッド");
+    IO.println("親のdisplayメソッド");
   }
 }

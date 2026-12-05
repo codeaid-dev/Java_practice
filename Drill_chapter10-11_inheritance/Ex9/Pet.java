@@ -1,5 +1,5 @@
 public class Pet {
   void play() {
-    System.out.println("遊んでいる");
+    IO.println("遊んでいる");
   }
 }

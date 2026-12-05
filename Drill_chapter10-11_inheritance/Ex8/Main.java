@@ -1,5 +1,5 @@
 public class Main {
-  public static void main(String[] args) {
+  void main() {
     C obj = new C();
     obj.methodA();
     obj.methodB();

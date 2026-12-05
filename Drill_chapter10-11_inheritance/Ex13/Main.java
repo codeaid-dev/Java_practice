@@ -1,5 +1,5 @@
 public class Main {
-  public static void main(String[] args) {
+  void main() {
     Duck duck = new Duck();
     duck.fly();
     duck.swim();

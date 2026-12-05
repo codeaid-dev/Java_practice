@@ -4,8 +4,8 @@ public abstract class Game {
   abstract void end();
 
   public final void play() {
-      initialize();
-      start();
-      end();
+    initialize();
+    start();
+    end();
   }
 }

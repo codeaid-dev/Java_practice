@@ -1,6 +1,6 @@
 public class Main {
-  public static void main(String[] args) {
-      Child child = new Child();
-      child.printNames();
+  void main() {
+    Child child = new Child();
+    child.printNames();
   }
 }
