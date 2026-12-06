@@ -12,30 +12,28 @@ public class JsonSample {
     //String script = "{\"Yamada\":\"abcde\"}";
     System.out.print("ユーザー名 >>");
     String username = new java.util.Scanner(System.in).nextLine();
-//    String username = new java.util.Scanner(System.in, "Shift-JIS").nextLine(); //for Windows
     System.out.print("パスワード >>");
     String password = new java.util.Scanner(System.in).nextLine();
-//    String password = new java.util.Scanner(System.in, "Shift-JIS").nextLine(); //for Windows
 
     ObjectMapper mapper = new ObjectMapper();
     mapper.enable(SerializationFeature.INDENT_OUTPUT);
     File json = new File("sample.json");
     if (json.exists()) { //ファイルが存在する
       /* try {
-          User user = mapper.readValue(script, User.class);
-          System.out.println(user.username);
+        User user = mapper.readValue(script, User.class);
+        System.out.println(user.username);
       } catch (IOException e) {
-          e.printStackTrace();
+        e.printStackTrace();
       } */
 
       try {
         JsonNode root = mapper.readTree(json);
         Iterator<String> fieldNames = root.fieldNames();
         while (fieldNames.hasNext()) {
-            String fieldName = fieldNames.next();
-            System.out.println(fieldName);
-            JsonNode node = root.get(fieldName);
-            System.out.println(node.toString());
+          String fieldName = fieldNames.next();
+          System.out.println(fieldName);
+          JsonNode node = root.get(fieldName);
+          System.out.println(node.toString());
         }
         ObjectNode onode = root.deepCopy();
         onode.put(username, password);
