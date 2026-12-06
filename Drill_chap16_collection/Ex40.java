@@ -1,0 +1,27 @@
+import java.util.ArrayList;
+
+void main() {
+  int wc = 0;
+  while (true) {
+    wc = Integer.parseInt(IO.readln("パスワード桁数："));
+    if (wc >= 8 && wc <= 32) {
+      break;
+    } else {
+      IO.println("8~32までの桁数を入力してください");
+    }
+  }
+  int ascii_s = 33;
+  int ascii_e = 126;
+
+  ArrayList<String> password = new ArrayList<String>();
+  for (int i = 0; i < wc; i++) {
+    int index = new java.util.Random().nextInt(ascii_e-ascii_s)+ascii_s;
+    password.add(Character.toString((char)index));
+  }
+
+  String result = "";
+  for (String pass : password) {
+    result += pass;
+  }
+  IO.println("password: " + result);
+}

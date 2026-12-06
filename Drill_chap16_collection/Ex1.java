@@ -1,0 +1,13 @@
+import java.util.ArrayList;
+import java.util.List;
+
+void main() {
+  List<Integer> nums = new ArrayList<>(List.of(34,54,67,89,11,43,94));
+  Integer n = nums.get(4);
+  nums.remove(4);
+  IO.println("INDEX4を削除："+nums.toString());
+  nums.add(2,n);
+  IO.println("INDEX2を挿入："+nums.toString());
+  nums.add(n);
+  IO.println("最後に追加："+nums.toString());
+}
