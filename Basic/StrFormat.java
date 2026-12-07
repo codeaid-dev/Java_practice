@@ -12,6 +12,6 @@ public class StrFormat {
     IO.println(String.format("「%.2f」", d));
     IO.println(String.format("%tY年 %tm月 %td日", c,c,c));
     IO.println(String.format("%1$tH時 %1$tM分 %1$tS秒", c));
-    IO.printf("%1$tH時 %1$tM分 %1$tS秒\n", c);
+    System.out.printf("%1$tH時 %1$tM分 %1$tS秒\n", c);
   }
 }
