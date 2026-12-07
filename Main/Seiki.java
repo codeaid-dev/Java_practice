@@ -1,6 +1,6 @@
 public class Seiki {
   public static void main(String[] args) {
-    System.out.println(isValidPlayerName("ADJKJKJKJKJKJK"));
+    IO.println(isValidPlayerName("ADJKJKJKJKJKJK"));
   }
 
   public static boolean isValidPlayerName(String name) {

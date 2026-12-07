@@ -3,9 +3,9 @@ public class DivisionSample {
     try {
         int result = 10 / 0;
         // double result = 10 / 0.0;
-        // System.out.println(result);
+        // IO.println(result);
     } catch (ArithmeticException e) {
-        System.out.println(e.getMessage());
+        IO.println(e.getMessage());
     }
   }
 }

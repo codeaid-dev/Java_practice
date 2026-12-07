@@ -12,6 +12,6 @@ public class Ex31 {
         key = nums.charAt(key) - '0';
       }
     }
-    System.out.println(result);
+    IO.println(result);
   }
 }

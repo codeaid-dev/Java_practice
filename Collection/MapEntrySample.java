@@ -10,7 +10,7 @@ public class MapEntrySample {
       map.put(colors[i],codes[i]);
     }
     for (Map.Entry<String,String> entry : map.entrySet()) {
-      System.out.println(entry.getKey()+":"+entry.getValue());
+      IO.println(entry.getKey()+":"+entry.getValue());
     }
   }
 }

@@ -1,13 +1,13 @@
 public class Practice2 {
   public static void main(String[] args) {
-    System.out.print("入力 >>");
+    IO.print("入力 >>");
     String s = new java.util.Scanner(System.in).nextLine();
     if (s.equals("雨")) {
-      System.out.println("傘をさす");
+      IO.println("傘をさす");
     } else if (s.equals("晴れ")) {
-      System.out.println("帽子を被る");
+      IO.println("帽子を被る");
     } else {
-      System.out.println("何もしない");
+      IO.println("何もしない");
     }
   }
 }

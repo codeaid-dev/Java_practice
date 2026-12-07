@@ -13,7 +13,7 @@ public class Ex16 {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-        System.out.println("郵便番号検索: " + matcher.group());
+        IO.println("郵便番号検索: " + matcher.group());
     }
   }
 }

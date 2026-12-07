@@ -14,6 +14,6 @@ public class Ex30 {
         }
       }
     }
-    System.out.println(res);
+    IO.println(res);
   }
 }

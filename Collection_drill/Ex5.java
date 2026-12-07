@@ -15,6 +15,6 @@ public class Ex5 {
       else
         member.put("Akira", w);
     }
-    System.out.println(member.toString());
+    IO.println(member.toString());
   }
 }

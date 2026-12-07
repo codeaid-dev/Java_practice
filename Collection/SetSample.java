@@ -9,7 +9,7 @@ public class SetSample {
       set.add(jsweets[i]);
     }
     set.add("大福"); // 重複した要素の追加
-    System.out.println("set: "+set);
-    System.out.println("set check: "+set.contains("団子"));
+    IO.println("set: "+set);
+    IO.println("set check: "+set.contains("団子"));
   }
 }

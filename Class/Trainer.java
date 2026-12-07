@@ -7,6 +7,6 @@ public class Trainer {
     dog.showData();
     dog.setBreed("土佐犬");
     dog.showData();
-    System.out.println("取得した犬種："+dog.getBreed());
+    IO.println("取得した犬種："+dog.getBreed());
   }
 }

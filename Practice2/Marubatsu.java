@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Marubatsu {
   public static void main(String[] args) {
-    System.out.print("横数と縦数：");
+    IO.print("横数と縦数：");
     Scanner scan = new Scanner(System.in);
     String str = scan.nextLine();
     String[] size = str.split(",", 0);
@@ -21,7 +21,7 @@ public class Marubatsu {
           ch += marubatsu[1 - order];
         }
       }
-      System.out.println(ch);
+      IO.println(ch);
     }
     scan.close();
   }

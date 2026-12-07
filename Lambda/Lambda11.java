@@ -8,7 +8,7 @@ public class Lambda11 {
     scores.put("佐藤", 90);
     scores.put("鈴木", 75);
     scores.forEach((name, score) ->
-      System.out.println(name + "：" + score)
+      IO.println(name + "：" + score)
     );
   }
 }

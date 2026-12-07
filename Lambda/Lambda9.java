@@ -7,6 +7,6 @@ public class Lambda9 {
   fruits.add("りんご");
   fruits.add("みかん");
   fruits.add("ぶどう");
-  fruits.forEach(fruit -> System.out.println(fruit));
+  fruits.forEach(fruit -> IO.println(fruit));
   }
 }

@@ -8,7 +8,7 @@ public class Lambda7 {
     numbers.add(10);
     numbers.add(50);
     numbers.add(20);
-    System.out.println(numbers);
+    IO.println(numbers);
     // for (int i=0; i<numbers.size(); i++) {
     //   for (int j=1; j<numbers.size(); j++) {
     //     if (numbers.get(j-1) > numbers.get(j)) {
@@ -19,6 +19,6 @@ public class Lambda7 {
     //   }
     // }
     numbers.sort((a, b) -> a - b);
-    System.out.println(numbers);
+    IO.println(numbers);
   }
 }

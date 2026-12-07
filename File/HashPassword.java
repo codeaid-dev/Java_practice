@@ -6,12 +6,12 @@ import java.security.SecureRandom;
 public class HashPassword {
   public static void main(String[] args) {
     String salt = generateSalt();
-    System.out.println(salt);
+    IO.println(salt);
     String password = "12345";
     String hash = hashPassword(password, salt);
-    System.out.println(hash);
+    IO.println(hash);
   
-    System.out.println(verifyPassword("12345", hash));
+    IO.println(verifyPassword("12345", hash));
   }
 
   public static String generateSalt() {
@@ -36,11 +36,11 @@ public class HashPassword {
   }
 
   public static boolean verifyPassword(String password, String hashed) {
-    System.out.println(hashed);
+    IO.println(hashed);
     String salt = hashed.substring(0,24);
-    System.out.println(salt);
+    IO.println(salt);
     String check = hashPassword(password, salt);
-    System.out.println(check);
+    IO.println(check);
     return check.equals(hashed);
   }
 }

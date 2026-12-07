@@ -12,13 +12,13 @@ public class FromFile {
 
       str = br.readLine();
       while(str != null) {
-        System.out.println(str);
+        IO.println(str);
         str = br.readLine();
       }
-      System.out.println("end of file loading");
+      IO.println("end of file loading");
       br.close();
     } catch (IOException e) {
-      System.out.println(e);
+      IO.println(e);
     }
   }
 }

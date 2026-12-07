@@ -12,6 +12,6 @@ public class Ex39 {
       w1.addAll(w2);
       result.add(w1);
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

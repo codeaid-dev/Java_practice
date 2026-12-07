@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Ex75 {
   public static void main(String[] args) {
-    System.out.print("入力 >>");
+    IO.print("入力 >>");
     int num = new Scanner(System.in).nextInt();
     String calc = "";
     while (num != 1) {
@@ -13,7 +13,7 @@ public class Ex75 {
         res += (int)Math.pow(Double.parseDouble(s), 2);
       }
       if (calc.indexOf("<"+res+">") != -1) {
-        System.out.println("ラッキーナンバーではありません");
+        IO.println("ラッキーナンバーではありません");
         calc += "<"+res+">";
         break;
       }
@@ -21,8 +21,8 @@ public class Ex75 {
       calc += "<"+res+">";
     }
     if (num == 1) {
-      System.out.println("ラッキーナンバーです");
+      IO.println("ラッキーナンバーです");
     }
-    System.out.println(calc);
+    IO.println(calc);
   }
 }

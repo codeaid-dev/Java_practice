@@ -9,9 +9,9 @@ public class ZonedTimeChange {
     ZonedDateTime newyork = tokyo.withZoneSameInstant(ZoneId.of("America/New_York"));
     String s1 = tokyo.format(dtf);
     String s2 = newyork.format(dtf);
-    System.out.println(tokyo);
-    System.out.println(newyork);
-    System.out.println(s1);
-    System.out.println(s2);
+    IO.println(tokyo);
+    IO.println(newyork);
+    IO.println(s1);
+    IO.println(s2);
   }
 }

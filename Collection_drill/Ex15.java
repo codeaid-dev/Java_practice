@@ -11,11 +11,11 @@ public class Ex15 {
     menu2.put("cake",300);
     menu2.put("parfait",400);
     menu1.putAll(menu2);
-    System.out.println(menu1.toString());
+    IO.println(menu1.toString());
     Integer total=0;
     for (Integer n : menu1.values()) {
       total += n;
     }
-    System.out.println("合計："+total);
+    IO.println("合計："+total);
   }
 }

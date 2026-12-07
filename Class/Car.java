@@ -6,6 +6,6 @@ public abstract class Car {
   }
   public abstract void run();
 //  public void run() {
-//    System.out.println("ブッブー");
+//    IO.println("ブッブー");
 //  }
 }

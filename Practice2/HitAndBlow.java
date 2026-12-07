@@ -13,7 +13,7 @@ public class HitAndBlow {
         digits.add(n);
       //}
     }
-    //System.out.println(digits); // 正解を表示
+    //IO.println(digits); // 正解を表示
     String target = "";
     for (int n : digits) {
       target += Integer.toString(n);
@@ -28,7 +28,7 @@ public class HitAndBlow {
       int blow = 0;
       // 4桁の入力を求める
       while(num.length() != 4) {
-        System.out.println("数字入力（4桁）：");
+        IO.println("数字入力（4桁）：");
         String str = scan.nextLine();
         num = str.trim();
       }
@@ -59,14 +59,14 @@ public class HitAndBlow {
         }
       }
       if (hit == 4) {
-        System.out.println("クリア！！");
+        IO.println("クリア！！");
         break;
       } else {
-        System.out.println(hit+" hit");
-        System.out.println(blow+" blow");
+        IO.println(hit+" hit");
+        IO.println(blow+" blow");
       }
     }
-    System.out.println("ターゲット："+target);
+    IO.println("ターゲット："+target);
     scan.close();
   }
 }

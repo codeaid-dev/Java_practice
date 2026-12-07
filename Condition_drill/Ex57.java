@@ -1,6 +1,6 @@
 public class Ex57 {
   public static void main(String[] args) {
-    System.out.print("入力>>");
+    IO.print("入力>>");
     String s = new java.util.Scanner(System.in).nextLine();
     String[] nums = s.split(" ");
     boolean exist = false;
@@ -11,7 +11,7 @@ public class Ex57 {
         }
       }
       if (!exist) {
-        System.out.println(i);
+        IO.println(i);
         break;
       } else {
         exist = false;

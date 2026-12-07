@@ -6,7 +6,7 @@ import java.util.List;
 
 public class Ex27 {
   public static void main(String[] args) {
-    System.out.print("入力>>");
+    IO.print("入力>>");
     String s = new java.util.Scanner(System.in).nextLine();
     List<String> ss = List.of(s.split(""));
     Set<String> set = new HashSet<>(ss);
@@ -20,6 +20,6 @@ public class Ex27 {
       }
       result.put(c,count);
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

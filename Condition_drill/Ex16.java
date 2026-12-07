@@ -1,7 +1,7 @@
 public class Ex16 {
   public static void main(String[] args) {
     int[] numbers = {10, 20, 30, 40, 50};
-    System.out.print("ローテート数: ");
+    IO.print("ローテート数: ");
     int rotate = new java.util.Scanner(System.in).nextInt();
     for (int r = 0; r < rotate; r++) {
       int first = numbers[0];
@@ -11,6 +11,6 @@ public class Ex16 {
       numbers[numbers.length - 1] = first;
     }
 
-    System.out.println("ローテートした配列: " + java.util.Arrays.toString(numbers));
+    IO.println("ローテートした配列: " + java.util.Arrays.toString(numbers));
   }
 }

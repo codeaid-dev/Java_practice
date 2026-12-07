@@ -3,9 +3,9 @@ public class FinallySample {
     try {
       testException();
     } catch (Exception e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
     } finally {
-      System.out.println("Do finally block.");
+      IO.println("Do finally block.");
     }
   }
   public static void testException() {

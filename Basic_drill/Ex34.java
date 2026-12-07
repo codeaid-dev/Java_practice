@@ -10,12 +10,12 @@ public class Ex34 {
     res2[0] = number[2];
     res2[1] = number[3];
     res2[2] = number[4];
-    System.out.println(java.util.Arrays.toString(res1));
-    System.out.println(java.util.Arrays.toString(res2));
+    IO.println(java.util.Arrays.toString(res1));
+    IO.println(java.util.Arrays.toString(res2));
     */
     System.arraycopy(number, 0, res1, 0, res1.length);
-    System.out.println(java.util.Arrays.toString(res1));
+    IO.println(java.util.Arrays.toString(res1));
     System.arraycopy(number, 2, res2, 0, res2.length);
-    System.out.println(java.util.Arrays.toString(res2));
+    IO.println(java.util.Arrays.toString(res2));
   }
 }

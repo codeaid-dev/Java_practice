@@ -9,7 +9,7 @@ public class Ex12 {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-        System.out.println("タグ検索: " + matcher.group());
+        IO.println("タグ検索: " + matcher.group());
     }
   }
 }

@@ -1,8 +1,8 @@
 public class Ex13 {
   public static void main(String[] args) {
-    System.out.print("入力1>>");
+    IO.print("入力1>>");
     String s1 = new java.util.Scanner(System.in).nextLine();
-    System.out.print("入力2>>");
+    IO.print("入力2>>");
     String s2 = new java.util.Scanner(System.in).nextLine();
     int cnt=0;
     for (int i=0; i<s1.length(); i++) {
@@ -10,6 +10,6 @@ public class Ex13 {
         cnt++;
       }
     }
-    System.out.println("同じ文字は："+cnt+"個");
+    IO.println("同じ文字は："+cnt+"個");
   }
 }

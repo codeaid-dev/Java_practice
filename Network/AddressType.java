@@ -8,17 +8,17 @@ public class AddressType {
       String hostaddress = addr.getHostAddress();
       String str = (hostname.equals(hostaddress) ? "/"+hostaddress : hostname+"/"+hostaddress);
       if (addr.isAnyLocalAddress() || addr.isLoopbackAddress()) {
-        System.out.println(str + " is loopback address.");
+        IO.println(str + " is loopback address.");
       } else {
-        System.out.println(str + " is global address.");
+        IO.println(str + " is global address.");
       }
       if (addr.isMulticastAddress()) {
-        System.out.println(str + " is interface-local multicast address.");
+        IO.println(str + " is interface-local multicast address.");
       } else {
-        System.out.println(str + " is unicast address.");
+        IO.println(str + " is unicast address.");
       }
     } catch (Exception e) {
-      System.out.println("Could not resolut: "+args[0]);
+      IO.println("Could not resolut: "+args[0]);
     }
   }
 }

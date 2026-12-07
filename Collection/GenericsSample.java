@@ -4,8 +4,8 @@ public class GenericsSample {
     Box<Integer> bi = new Box<>();
     bs.put("Hello!");
     bi.put(100);
-    System.out.println(bs.get());
-    System.out.println(bi.get());
+    IO.println(bs.get());
+    IO.println(bi.get());
   }
 }
 

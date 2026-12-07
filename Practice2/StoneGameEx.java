@@ -6,7 +6,7 @@ public class StoneGameEx {
     int max = 0;
     // 最初に取っていく石の数を入力する
     while (max < 10) {
-      System.out.println("石の数を入力してください（10個以上)：");
+      IO.println("石の数を入力してください（10個以上)：");
       String str = scan.nextLine();
       str = str.trim();
       max = Integer.parseInt(str);
@@ -18,11 +18,11 @@ public class StoneGameEx {
     // 人が取る数は1~3なのでそれ以外の数値のときは繰り返し聞く
     int turn = (max%4 == 1) ? 2 : 1;
     while (true) {
-      System.out.println("石の数："+Integer.toString(max));
+      IO.println("石の数："+Integer.toString(max));
       if (max <= 1) break;
 
       if (turn == 1) {
-        System.out.println("わたしの番です");
+        IO.println("わたしの番です");
         int p1 = 0;
         if (max <= 4) {
           p1 = max - 1;
@@ -32,14 +32,14 @@ public class StoneGameEx {
             p1 = 1;
           }
         }
-        System.out.println("コンピューターは"+Integer.toString(p1)+"個取りました");
+        IO.println("コンピューターは"+Integer.toString(p1)+"個取りました");
         turn = 2;
         max -= p1;
       } else {
-        System.out.println("あなたの番です");
+        IO.println("あなたの番です");
         int p2 = 0;
         while (p2 < 1 || p2 > 3) {
-          System.out.println("いくつ取りますか？（1〜3個）");
+          IO.println("いくつ取りますか？（1〜3個）");
           String str = scan.nextLine();
           str = str.trim();
           p2 = Integer.parseInt(str);
@@ -51,13 +51,13 @@ public class StoneGameEx {
 
     // 結果を判定する
     if (max == 1 && turn == 1) {
-      System.out.println("あなたの勝ちです");
+      IO.println("あなたの勝ちです");
     } else if (max == 1 && turn == 2) {
-      System.out.println("コンピューターの勝ちです");
+      IO.println("コンピューターの勝ちです");
     } else if (max < 1 && turn == 1) {
-      System.out.println("あなたの反則負けです");
+      IO.println("あなたの反則負けです");
     } else if (max < 1 && turn == 2) {
-      System.out.println("コンピューターの反則負けです");
+      IO.println("コンピューターの反則負けです");
     }
     scan.close();
   }

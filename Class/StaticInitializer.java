@@ -4,12 +4,12 @@ public class StaticInitializer {
 
     // static初期化ブロック
     static {
-        System.out.println("staticブロックが実行されました。");
+        IO.println("staticブロックが実行されました。");
         number = 100;
     }
 
     public static void main(String[] args) {
-        System.out.println("mainメソッド開始");
-        System.out.println("numberの値 = " + number);
+        IO.println("mainメソッド開始");
+        IO.println("numberの値 = " + number);
     }
 }

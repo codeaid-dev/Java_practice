@@ -12,7 +12,7 @@ public class CastSample {
         sb1.method1();
         sb1.method2();
     } else {
-        System.out.println("sc1をダウンキャストできません");
+        IO.println("sc1をダウンキャストできません");
     }
     
     SuperClass sc2 = new SuperClass();
@@ -26,19 +26,19 @@ public class CastSample {
         sb2.method1();
         sb2.method2();
     } else {
-        System.out.println("sc2をダウンキャストできません");
+        IO.println("sc2をダウンキャストできません");
     }
   }
 }
 
 class SuperClass {
   public void method1() {
-      System.out.println("スーパークラスのメソッドを実行");
+      IO.println("スーパークラスのメソッドを実行");
   }
 }
 
 class SubClass extends SuperClass {
   public void method2() {
-      System.out.println("サブクラスのメソッドを実行");
+      IO.println("サブクラスのメソッドを実行");
   }
 }

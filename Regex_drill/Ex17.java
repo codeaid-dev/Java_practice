@@ -14,9 +14,9 @@ public class Ex17 {
 
     while (matcher.find()) {
       if (matcher.group(1) != null) {
-        System.out.println("郵便番号検索: " + matcher.group(1));
+        IO.println("郵便番号検索: " + matcher.group(1));
       } else if (matcher.group(2) != null) {
-        System.out.println("電話番号検索: " + matcher.group(2));
+        IO.println("電話番号検索: " + matcher.group(2));
       }
     }
   }

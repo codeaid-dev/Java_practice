@@ -1,6 +1,6 @@
 public class Main {
   public static void main(String[] args) {
-    System.out.println(Car.getType());
+    IO.println(Car.getType());
     Car car = new Car();
     car.refuel(50);
     car.accelerate(30);

@@ -24,10 +24,10 @@ public class Ex8Windows {
               Integer.parseInt(data[1])));
       }
       list.sort(Comparator.comparing((Player p) -> p.score).reversed());
-      System.out.println("名前,スコア,順位");
+      IO.println("名前,スコア,順位");
       int rank = 1;
       for(Player player : list){
-        System.out.println(player.name + "," + player.score+","+rank+"位");
+        IO.println(player.name + "," + player.score+","+rank+"位");
         rank++;
       }
     } catch(IOException e){

@@ -9,6 +9,6 @@ public class Ex28 {
     for (int i=0; i<keys.length; i++) {
       result.put(keys[i],values[i]);
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

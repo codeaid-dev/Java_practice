@@ -10,6 +10,6 @@ public class Ex30 {
         result.put(key,map.get(key));
       }
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

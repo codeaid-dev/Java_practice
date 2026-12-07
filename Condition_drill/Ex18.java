@@ -10,6 +10,6 @@ public class Ex18 {
         result += i+"x"+(num/i)+"="+num+" ";
       }
     }
-    System.out.println(result);    
+    IO.println(result);    
   }
 }

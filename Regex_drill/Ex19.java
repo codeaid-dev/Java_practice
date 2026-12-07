@@ -15,7 +15,7 @@ public class Ex19 {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-      System.out.println("行検索: " + matcher.group());
+      IO.println("行検索: " + matcher.group());
     }
   }
 }

@@ -31,8 +31,8 @@ public class Ex41 {
     contents.add(items);
     accounts.put("class3",contents);
 
-    System.out.println(accounts.toString());
-    System.out.print(">>");
+    IO.println(accounts.toString());
+    IO.print(">>");
     String s = new java.util.Scanner(System.in).nextLine();
     List<String> res_class = new ArrayList<>();
     boolean output = false;
@@ -41,8 +41,8 @@ public class Ex41 {
       for (Map<String,String> map : list) {
         if (map.get("mail").equals(s)) {
           if (!output) {
-            System.out.println("メールアドレス："+s);
-            System.out.println("名前："+map.get("name"));
+            IO.println("メールアドレス："+s);
+            IO.println("名前："+map.get("name"));
             output=true;
           }
           res_class.add(key);
@@ -50,9 +50,9 @@ public class Ex41 {
       }
     }
     if (!output) {
-      System.out.println("メールアドレス："+s);
-      System.out.println("名前：ありません");
+      IO.println("メールアドレス："+s);
+      IO.println("名前：ありません");
     }
-    System.out.println("所属クラス："+res_class.toString());
+    IO.println("所属クラス："+res_class.toString());
   }
 }

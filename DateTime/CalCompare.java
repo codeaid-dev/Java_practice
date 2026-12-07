@@ -5,8 +5,8 @@ public class CalCompare {
     Calendar cal2 = Calendar.getInstance();
     cal.set(Calendar.YEAR, 2024);
     cal2.set(Calendar.YEAR, 2019);
-    System.out.println(cal.before(cal2));
-    System.out.println(cal.equals(cal2));
-    System.out.println(cal.after(cal2));
+    IO.println(cal.before(cal2));
+    IO.println(cal.equals(cal2));
+    IO.println(cal.after(cal2));
   }
 }

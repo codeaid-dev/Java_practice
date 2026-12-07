@@ -10,6 +10,6 @@ public class Ex22 {
         listThree[i] = listTwo[i];
       }
     }
-    System.out.println(java.util.Arrays.toString(listThree));
+    IO.println(java.util.Arrays.toString(listThree));
   }
 }

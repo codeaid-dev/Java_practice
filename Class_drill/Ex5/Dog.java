@@ -4,11 +4,11 @@ public class Dog {
     this.name = name;
   }
   public void bark() {
-    System.out.println("ワンワン");
+    IO.println("ワンワン");
   }
   public void bark(int times) {
     for (int i=0; i<times; i++) {
-      System.out.println("ワンワン");
+      IO.println("ワンワン");
     }
   }
   public void setName(String name) {
@@ -23,6 +23,6 @@ public class Dog {
   }
   public static void main(String[] args) {
     Dog g = new Dog("Jiro");
-    System.out.println(g.toString());
+    IO.println(g.toString());
   }
 }

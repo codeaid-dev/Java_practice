@@ -20,9 +20,9 @@ public class Dog {
 	}
 
 	public void showData() {
-		System.out.println("Breed is " + breed);
-		System.out.println("Size is " + size);
-		System.out.println("Age is " + age + " years old");
-		System.out.println("Color is " + color);
+		IO.println("Breed is " + breed);
+		IO.println("Size is " + size);
+		IO.println("Age is " + age + " years old");
+		IO.println("Color is " + color);
 	}
 }

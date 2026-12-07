@@ -3,7 +3,7 @@ public class ExceptionMethod {
     try {
       divide(10, 0);
     } catch (Exception e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
     }
   }
   public static int divide(int a, int b) throws ArithmeticException {

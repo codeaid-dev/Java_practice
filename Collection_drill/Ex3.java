@@ -11,6 +11,6 @@ public class Ex3 {
       w.add(n*n);
       result.add(w);
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

@@ -5,6 +5,6 @@ public class Ex3 {
     int kind = 310;
     String ch = kanas.substring(5,6);
     int num = 1234;
-    System.out.println(prefs.substring(7,9)+" "+kind+" "+ch+" "+num);
+    IO.println(prefs.substring(7,9)+" "+kind+" "+ch+" "+num);
   }
 }

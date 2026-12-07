@@ -3,9 +3,9 @@ public class Ex10 {
     try {
       checkAge(17);
     } catch (InvalidAgeException e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
     } catch (IllegalArgumentException e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
     }
   }
   public static void checkAge(int age) throws InvalidAgeException {
@@ -14,7 +14,7 @@ public class Ex10 {
     } if (age <= 0) {
       throw new IllegalArgumentException("年齢が0です");
     }
-    System.out.println("年齢は18以上です");
+    IO.println("年齢は18以上です");
   }
 }
 

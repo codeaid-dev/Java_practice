@@ -1,6 +1,6 @@
 public class Ex45 {
   public static void main(String[] args) {
-    System.out.print("行列数 >>");
+    IO.print("行列数 >>");
     String s = new java.util.Scanner(System.in).nextLine();
     String[] rc = s.split(",");
     String res = "";
@@ -10,6 +10,6 @@ public class Ex45 {
       }
       res += "\n";
     }
-    System.out.print(res);
+    IO.print(res);
   }
 }

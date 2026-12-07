@@ -10,6 +10,6 @@ public class Person {
   }
   public static void main(String[] args) {
     Person p = new Person("Yamada",28);
-    System.out.println(p.toString());
+    IO.println(p.toString());
   }
 }

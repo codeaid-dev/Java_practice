@@ -17,25 +17,25 @@ public class TCPClient {
       BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(os));
       bw.write(message + "\n");
       bw.flush();
-      System.out.println("to server: " + message);
+      IO.println("to server: " + message);
 
       BufferedReader br = new BufferedReader(new InputStreamReader(is));
       String str = br.readLine();
-      System.out.println("from server: " + str);
+      IO.println("from server: " + str);
       //while (str != null) {
-        //System.out.println("from server: " + str);
+        //IO.println("from server: " + str);
         //str = br.readLine();
       //}
 
     } catch(Exception e) {
       e.printStackTrace();
-      System.out.println("Socket error.");
+      IO.println("Socket error.");
     } finally {
       try {
         socket.close();
       } catch(IOException ioe) {
         ioe.printStackTrace();
-        System.out.println("close error.");
+        IO.println("close error.");
       }
     }
   }

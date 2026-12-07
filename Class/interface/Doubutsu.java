@@ -2,13 +2,13 @@ interface Animal {}
 
 class Dog implements Animal {
   void bark() {
-    System.out.println("わんわん");
+    IO.println("わんわん");
   }
 }
 
 class Cat implements Animal {
   void meow() {
-    System.out.println("にゃーにゃー");
+    IO.println("にゃーにゃー");
   }
 }
 

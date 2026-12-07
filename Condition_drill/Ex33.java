@@ -1,8 +1,8 @@
 public class Ex33 {
   public static void main(String[] args) {
-    System.out.print("文字列1>>");
+    IO.print("文字列1>>");
     String s1 = new java.util.Scanner(System.in).nextLine();
-    System.out.print("文字列2>>");
+    IO.print("文字列2>>");
     String s2 = new java.util.Scanner(System.in).nextLine();
     boolean flag = false;
     for (int i=0; i<s1.length(); i++) {
@@ -14,9 +14,9 @@ public class Ex33 {
       }
     }
     if (flag) {
-        System.out.println("No");
+        IO.println("No");
     } else {
-        System.out.println("Yes");
+        IO.println("Yes");
     }
   }
 }

@@ -8,7 +8,7 @@ public class Ex4 {
             new FileInputStream("input.txt"), "UTF-8")) {
       int data;
       while ((data = reader.read()) != -1) {
-        System.out.print((char)data);
+        IO.print((char)data);
       }
     } catch (IOException e) {
       e.printStackTrace();

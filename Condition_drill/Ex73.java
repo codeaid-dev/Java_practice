@@ -5,11 +5,11 @@ public class Ex73 {
   public static void main(String[] args) {
     int result = 0;
     for (int i=1; i<=3; i++) {
-      System.out.print(i + "回目：");
+      IO.print(i + "回目：");
       new Scanner(System.in).nextLine();
       result += slot();
     }
-    System.out.println("合計：" + result);
+    IO.println("合計：" + result);
   }
 
   public static int slot() {
@@ -21,7 +21,7 @@ public class Ex73 {
       count[num] += 1;
       slot[i] = rool[num];
     }
-    System.out.println(String.join(" ", slot));
+    IO.println(String.join(" ", slot));
 
     int score = 0;
     for (int i=0; i<rool.length; i++) {
@@ -33,7 +33,7 @@ public class Ex73 {
         if (count[i] == 3) { score = 300; }
       }
     }
-    System.out.println(score);
+    IO.println(score);
     return score;
   }
 }

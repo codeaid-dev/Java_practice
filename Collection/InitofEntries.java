@@ -8,6 +8,6 @@ public class InitofEntries {
       entry(1, "a"),
       entry(2, "b"),
       entry(3, "c")));
-    System.out.println("map: "+map);
+    IO.println("map: "+map);
   }
 }

@@ -8,6 +8,6 @@ public class Ex53 {
         i++;
       }
     }
-    System.out.println(java.util.Arrays.toString(result));
+    IO.println(java.util.Arrays.toString(result));
   }
 }

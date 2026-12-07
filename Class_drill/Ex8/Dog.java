@@ -9,11 +9,11 @@ public class Dog {
     this.tricks = new String[5];
   }
   public void bark() {
-    System.out.println("ワンワン");
+    IO.println("ワンワン");
   }
   public void bark(int times) {
     for (int i=0; i<times; i++) {
-      System.out.println("ワンワン");
+      IO.println("ワンワン");
     }
   }
   public void setName(String name) {
@@ -43,7 +43,7 @@ public class Dog {
   public void showTricks() {
     for (String trick : tricks) {
       if (trick != null) {
-        System.out.println(trick);
+        IO.println(trick);
       }
     }
 }

@@ -15,9 +15,9 @@ public class Ex24 {
     member.add(name);
     name = new HashMap<>(Map.of("003","Yamada"));
     member.add(name);
-    System.out.println(member.toString());
+    IO.println(member.toString());
     Set<Map<String,String>> result1 = new HashSet<>(member);
-    System.out.println(result1.toString());
+    IO.println(result1.toString());
 
     List<List<Integer>> nums = new ArrayList<>();
     List<Integer> n1 = new ArrayList<>(List.of(1,2,3));
@@ -27,8 +27,8 @@ public class Ex24 {
     nums.add(n2);
     nums.add(n1);
     nums.add(n3);
-    System.out.println(nums.toString());
+    IO.println(nums.toString());
     Set<List<Integer>> result2 = new HashSet<>(nums);
-    System.out.println(result2.toString());
+    IO.println(result2.toString());
   }
 }

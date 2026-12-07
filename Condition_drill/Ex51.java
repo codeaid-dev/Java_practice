@@ -4,7 +4,7 @@ public class Ex51 {
     for (int i=0; i<nums.length; i++) {
       nums[i] = new java.util.Random().nextInt(15)+1;
     }
-    System.out.print("入力>>");
+    IO.print("入力>>");
     int num = new java.util.Scanner(System.in).nextInt();
     boolean exist=false;
     for (int n : nums) {
@@ -13,11 +13,11 @@ public class Ex51 {
         break;
       }
     }
-    System.out.println(java.util.Arrays.toString(nums));
+    IO.println(java.util.Arrays.toString(nums));
     if (exist) {
-      System.out.println("あります");
+      IO.println("あります");
     } else {
-      System.out.println("ありません");
+      IO.println("ありません");
     }
   }
 }

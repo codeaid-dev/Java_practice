@@ -12,7 +12,7 @@ public class HTMLParser {
 
     Elements finds = document.getElementsContainingOwnText(args[0]);
     for (Element find:finds) {
-      System.out.println("<"+find.tagName()+">"+find.html());
+      IO.println("<"+find.tagName()+">"+find.html());
       hierarchy.add(find.normalName());
       Element parent = find.parent();
       while (parent != null) {
@@ -25,7 +25,7 @@ public class HTMLParser {
 
     Elements els = document.select("img[src*="+args[0]+"]");
     for (Element find:els) {
-      System.out.println("<"+find.tagName()+" "+find.attributes().html()+">");
+      IO.println("<"+find.tagName()+" "+find.attributes().html()+">");
       hierarchy.add(find.normalName());
       Element parent = find.parent();
       while (parent != null) {
@@ -38,7 +38,7 @@ public class HTMLParser {
 
     if (hierarchy.size() != 0) {
       String result = String.join("->", hierarchy);
-      System.out.println(result);
+      IO.println(result);
     }
   }
 }

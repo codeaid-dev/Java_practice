@@ -16,7 +16,7 @@ public class UDPServerFile {
     int iPort = packet.getPort(); // client port
 
     String log = "Receiving: " + new String(data) + " (" + packet.getLength() + " bytes)" +" from client at " + strAddr + " on port " + iPort;
-    System.out.println(log);
+    IO.println(log);
 
     try {
       FileWriter fw = new FileWriter(args[1]);
@@ -24,7 +24,7 @@ public class UDPServerFile {
       pw.println(log);
       pw.close();
     } catch(IOException e) {
-      System.out.println(e);
+      IO.println(e);
     }
 
     packet.setData(data);

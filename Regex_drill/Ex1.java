@@ -1,8 +1,8 @@
 public class Ex1 {
   public static void main(String[] args) {
     String source = "Hello, World!";
-    System.out.println(source.matches(".*"));
-    System.out.println(source.matches(".+"));
-    System.out.println(source.matches(".{0,}"));
+    IO.println(source.matches(".*"));
+    IO.println(source.matches(".+"));
+    IO.println(source.matches(".{0,}"));
   }
 }

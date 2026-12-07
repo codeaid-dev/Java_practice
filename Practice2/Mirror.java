@@ -14,7 +14,7 @@ public class Mirror {
         result += ">";
       }
     }
-    System.out.println(result);
+    IO.println(result);
     scan.close();
   }
 }

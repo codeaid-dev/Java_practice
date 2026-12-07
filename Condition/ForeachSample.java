@@ -2,8 +2,8 @@ public class ForeachSample {
   public static void main(String[] args) {
     String[] langs = {"Java","Python","C#"};
     for (String val : langs) {
-      System.out.print(val + "/");
+      IO.print(val + "/");
     }
-    System.out.println("");
+    IO.println("");
   }
 }

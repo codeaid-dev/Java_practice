@@ -15,9 +15,9 @@ public class Ex7 {
         list.add(line.split(","));
       }
       list.sort(Comparator.comparing(data -> data[0]));
-      System.out.println("名前,スコア");
+      IO.println("名前,スコア");
       for(String[] data : list){
-        System.out.println(data[0] + "," + data[1]);
+        IO.println(data[0] + "," + data[1]);
       }
     } catch(IOException e){
       e.printStackTrace();

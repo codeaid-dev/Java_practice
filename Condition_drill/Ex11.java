@@ -10,8 +10,8 @@ public class Ex11 {
         result += i+"番目の値("+arr1[i]+","+arr2[i]+")\n";
       }
     }
-    System.out.println(java.util.Arrays.toString(arr1));
-    System.out.println(java.util.Arrays.toString(arr2));
-    System.out.print(result);
+    IO.println(java.util.Arrays.toString(arr1));
+    IO.println(java.util.Arrays.toString(arr2));
+    IO.print(result);
   }
 }

@@ -8,14 +8,14 @@ public class Ex11 {
       question += c;
     }
     long start = System.currentTimeMillis();
-    System.out.println(question);
-    System.out.print("入力 >>");
+    IO.println(question);
+    IO.print("入力 >>");
     String answer = new java.util.Scanner(System.in).nextLine();
     if (answer.equals(question)) {
       long end = System.currentTimeMillis();
-      System.out.println("正解です：かかった時間は" + ((double)(end - start)/1000) + "秒でした");
+      IO.println("正解です：かかった時間は" + ((double)(end - start)/1000) + "秒でした");
     } else {
-      System.out.println("間違いです");
+      IO.println("間違いです");
     }
   }
 }

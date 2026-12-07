@@ -7,12 +7,12 @@ public class Ex52 {
       uranai[i] = uranai[r];
       uranai[r] = w;
     }
-    System.out.print("0~3を選択>>");
+    IO.print("0~3を選択>>");
     int u = new java.util.Scanner(System.in).nextInt();
     if (u >= 0 && u <= 3) {
-      System.out.println(uranai[u]);
+      IO.println(uranai[u]);
     } else {
-      System.out.println("占えません");
+      IO.println("占えません");
     }
   }
 }

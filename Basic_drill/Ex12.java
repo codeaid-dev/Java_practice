@@ -1,10 +1,10 @@
 public class Ex12 {
   public static void main(String[] args) {
-    System.out.print("入力 >>");
+    IO.print("入力 >>");
     String s = new java.util.Scanner(System.in).nextLine();
-    System.out.print("オフセット >>");
+    IO.print("オフセット >>");
     int n = new java.util.Scanner(System.in).nextInt();
-    System.out.println(s);
-    System.out.println(s.substring(n));
+    IO.println(s);
+    IO.println(s.substring(n));
   }
 }

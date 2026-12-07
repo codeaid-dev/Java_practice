@@ -16,6 +16,6 @@ public class Lambda6 {
     //   }
     // }
     numbers.removeIf(number -> number % 2 == 0);
-    System.out.println(numbers);
+    IO.println(numbers);
   }
 }

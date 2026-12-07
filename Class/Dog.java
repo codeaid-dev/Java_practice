@@ -24,10 +24,10 @@ public class Dog {
   }
 
   public void showData() {
-    System.out.println("犬種は、" + breed);
-    System.out.println("大きさは、" + size);
-    System.out.println("年齢は、" + age + "歳");
-    System.out.println("色は、" + color);
+    IO.println("犬種は、" + breed);
+    IO.println("大きさは、" + size);
+    IO.println("年齢は、" + age + "歳");
+    IO.println("色は、" + color);
   }
 
   public static void main(String[] args) {

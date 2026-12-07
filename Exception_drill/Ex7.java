@@ -5,12 +5,12 @@ public class Ex7 {
       try {
         str.length();
       } catch (NullPointerException e) {
-        System.out.println("nullオブジェクトを参照(内部例外処理)");
+        IO.println("nullオブジェクトを参照(内部例外処理)");
       }
-      System.out.println("外部例外処理");
+      IO.println("外部例外処理");
       str.length();
     } catch (NullPointerException e) {
-      System.out.println("nullオブジェクトを参照(外部例外処理)");
+      IO.println("nullオブジェクトを参照(外部例外処理)");
     }
   }
 }

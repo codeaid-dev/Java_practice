@@ -6,7 +6,7 @@ public class Ex20 {
     String[] days = {"日","月","火","水","木","金","土"};
     Map<String,Double> week = new LinkedHashMap<>();
     for (String day : days) {
-      System.out.print(day+"曜日のデータを入力>>");
+      IO.print(day+"曜日のデータを入力>>");
       double temp = new java.util.Scanner(System.in).nextDouble();
       week.put(day,temp);
     }

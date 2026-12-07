@@ -10,15 +10,15 @@ public class CharMissing {
         str += alp[i];
       }
     }
-    System.out.println(str + "\n");
-    System.out.print("抜けているのは？>");
+    IO.println(str + "\n");
+    IO.print("抜けているのは？>");
     Scanner scan = new Scanner(System.in);
     String ans = scan.nextLine();
 
     if (ans.equalsIgnoreCase(alp[hide])) {
-      System.out.println("正解！\n");
+      IO.println("正解！\n");
     } else {
-      System.out.println("不正解\n正解は「"+alp[hide]+"」\n");
+      IO.println("不正解\n正解は「"+alp[hide]+"」\n");
     }
     scan.close();
   }

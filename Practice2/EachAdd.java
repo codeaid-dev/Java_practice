@@ -4,7 +4,7 @@ public class EachAdd {
   public static void main(String[] args) {
     ArrayList<String> nums = new ArrayList<String>();
     int num = new java.util.Random().nextInt(9)+1;
-    System.out.println("選んだ数値："+Integer.toString(num));
+    IO.println("選んだ数値："+Integer.toString(num));
 
     for (int i = 0; i < 10; i++) {
       num += num;
@@ -16,6 +16,6 @@ public class EachAdd {
       nums.add(Integer.toString(num));
     }
     String result = String.join(",", nums);
-    System.out.println(result);
+    IO.println(result);
   }
 }

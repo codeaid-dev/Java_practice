@@ -5,12 +5,12 @@ public class Ex40 {
   public static void main(String[] args) {
     int wc = 0;
     while (true) {
-      System.out.print("パスワード桁数：");
+      IO.print("パスワード桁数：");
       wc = new Scanner(System.in).nextInt();
       if (wc >= 8 && wc <= 32) {
         break;
       } else {
-        System.out.println("8~32までの桁数を入力してください");
+        IO.println("8~32までの桁数を入力してください");
       }
     }
     int ascii_s = 33;
@@ -26,6 +26,6 @@ public class Ex40 {
     for (String pass : password) {
       result += pass;
     }
-    System.out.println("password: " + result);
+    IO.println("password: " + result);
   }
 }

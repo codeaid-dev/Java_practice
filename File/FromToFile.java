@@ -25,7 +25,7 @@ public class FromToFile {
       br.close();
       pw.close();
     } catch (IOException e) {
-      System.out.println(e);
+      IO.println(e);
     }
   }
 

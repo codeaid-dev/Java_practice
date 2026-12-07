@@ -11,7 +11,7 @@ public class Ex72 {
       }
       number++;
     }
-    System.out.println(Arrays.deepToString(data));
+    IO.println(Arrays.deepToString(data));
     int[] cards = new int[5];
     int index1 = 0;
     while (index1 < 5) {
@@ -23,8 +23,8 @@ public class Ex72 {
         index1++;
       }
     }
-//    System.out.println(Arrays.deepToString(data));
-    System.out.println(Arrays.toString(cards));
+//    IO.println(Arrays.deepToString(data));
+    IO.println(Arrays.toString(cards));
     int[] counts = new int[14]; // インデックス0は未使用
     // 出現回数をカウント
     //int[] nums = {2,3,3,3,2}; // for test
@@ -46,17 +46,17 @@ public class Ex72 {
 
     // 役の判定
     if (four == 1) {
-        System.out.println("フォーカード");
+        IO.println("フォーカード");
     } else if (three == 1 && pair == 1) {
-        System.out.println("フルハウス");
+        IO.println("フルハウス");
     } else if (three == 1) {
-        System.out.println("スリーカード");
+        IO.println("スリーカード");
     } else if (pair == 2) {
-        System.out.println("ツーペア");
+        IO.println("ツーペア");
     } else if (pair == 1) {
-        System.out.println("ワンペア");
+        IO.println("ワンペア");
     } else {
-        System.out.println("ノーハンド");
+        IO.println("ノーハンド");
     }
   }
 }

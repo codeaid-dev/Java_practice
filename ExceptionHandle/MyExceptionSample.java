@@ -3,7 +3,7 @@ public class MyExceptionSample {
     try {
       throw new MyException("Test MyException");
     } catch (Exception e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
     }
   }
 }

@@ -10,6 +10,6 @@ public class Ex22 {
         result.add(n);
       }
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

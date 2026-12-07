@@ -1,6 +1,6 @@
 public class Ex49 {
   public static void main(String[] args) {
-    System.out.print(">>");
+    IO.print(">>");
     String s = new java.util.Scanner(System.in).nextLine();
     boolean flag = false;
     String result = "";
@@ -19,6 +19,6 @@ public class Ex49 {
           result += String.valueOf(s.charAt(i));
       }
     }
-    System.out.println(result);
+    IO.println(result);
   }
 }

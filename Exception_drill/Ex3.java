@@ -5,9 +5,9 @@ public class Ex3 {
       int result = 10 / 2;
       int num = numbers[5];
     } catch (ArithmeticException e) {
-      System.out.println("0で割ることはできません");
+      IO.println("0で割ることはできません");
     } catch (ArrayIndexOutOfBoundsException e) {
-      System.out.println("配列の範囲外です");
+      IO.println("配列の範囲外です");
     }
   }
 }

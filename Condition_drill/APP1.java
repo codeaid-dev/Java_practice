@@ -28,6 +28,6 @@ public class APP1 {
         }
       }
     }
-    System.out.println("スコア"+result+"点");
+    IO.println("スコア"+result+"点");
   }
 }

@@ -10,15 +10,15 @@ public class HitAndBlow2 {
       int num = random.nextInt(9) + 1;
       if (!numbers.contains(num)) numbers.add(num);
     }
-    System.out.println(numbers); // デバッグ用
+    IO.println(numbers); // デバッグ用
 
     Scanner sc = new Scanner(System.in);
 
     while (true) {
-      System.out.print(">> ");
+      IO.print(">> ");
       String[] str = sc.nextLine().split(",");
       if (str.length != 3) {
-        System.out.println("3つの数字をカンマ区切りで入力してください。");
+        IO.println("3つの数字をカンマ区切りで入力してください。");
         continue;
       }
 
@@ -27,7 +27,7 @@ public class HitAndBlow2 {
       int three = Integer.parseInt(str[2]);
 
       if (one == two || one == three || two == three) {
-        System.out.println("全て異なる数字を入力してください。");
+        IO.println("全て異なる数字を入力してください。");
         continue;
       }
 
@@ -55,11 +55,11 @@ public class HitAndBlow2 {
       }
 
       if (correct == 3) {
-        System.out.println("🎉 正解！ゲームクリア！");
-        System.out.println("答え: " + numbers);
+        IO.println("🎉 正解！ゲームクリア！");
+        IO.println("答え: " + numbers);
         break;
       } else {
-        System.out.println("✅ 完全一致: " + correct + " 個, 🔄 部分一致: " + partial + " 個");
+        IO.println("✅ 完全一致: " + correct + " 個, 🔄 部分一致: " + partial + " 個");
       }
     }
     sc.close();

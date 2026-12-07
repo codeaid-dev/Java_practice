@@ -32,16 +32,16 @@ public class Ex18 {
     team.add(info);
     member.put("B_class",team);
 
-    System.out.println(member);
+    IO.println(member);
 
     String s = member.get("A_class").get(1).get("temp");
     String[] temps = s.split(",");
-    System.out.println(temps[1]);
+    IO.println(temps[1]);
     s = member.get("B_class").get(1).get("temp");
     temps = s.split(",");
     temps[2] = "36.0";
     s = String.join(",", temps);
     member.get("B_class").get(1).put("temp",s);
-    System.out.println(java.util.Arrays.toString(temps));
+    IO.println(java.util.Arrays.toString(temps));
   }
 }

@@ -3,7 +3,7 @@ public class Ex6 {
     try {
       throw new MyException("これは自作例外です");
     } catch (MyException e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
     }
   }
 }

@@ -4,13 +4,13 @@ interface Vehicle {
 
 class Car implements Vehicle {
   public void run() {
-    System.out.println("ビューン");
+    IO.println("ビューン");
   }
 }
 
 class Bike implements Vehicle {
   public void run() {
-    System.out.println("ドッドッドッ");
+    IO.println("ドッドッドッ");
   }
 }
 

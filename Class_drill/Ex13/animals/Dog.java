@@ -6,15 +6,15 @@ public class Dog extends Animal implements Playable, Trainable {
   }
   @Override
   public void speak() {
-    System.out.println("ワンワン");
+    IO.println("ワンワン");
   }
   @Override
   public void play() {
-    System.out.println("遊んでいます");
+    IO.println("遊んでいます");
   }
   @Override
   public void train() {
-    System.out.println("トレーニング中");
+    IO.println("トレーニング中");
   }
   public static void main(String[] args) {
     Dog g = new Dog("Jiro");

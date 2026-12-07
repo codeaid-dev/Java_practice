@@ -10,6 +10,6 @@ public class Ex70 {
       }
       number++;
     }
-    System.out.println(Arrays.deepToString(data));
+    IO.println(Arrays.deepToString(data));
   }
 }

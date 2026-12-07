@@ -11,6 +11,6 @@ public class Ex2 {
     for (String[] iro : rgb) {
       color.put(iro[0], iro[1]);
     }
-    System.out.println(color.toString());
+    IO.println(color.toString());
   }
 }

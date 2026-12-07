@@ -9,6 +9,6 @@ public class Ex11 {
     for (int i=0; i<days.length; i++) {
       map.put(days[i], temp[i]);
     }
-    System.out.println(map.toString());
+    IO.println(map.toString());
   }
 }

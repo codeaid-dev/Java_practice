@@ -21,8 +21,8 @@ public class Ex17 {
 //    rgb = new ArrayList<>(Arrays.asList(255,255,0));
     rgb = new ArrayList<>(List.of(255,255,0));
     colors.put(rgb,"yellow");
-    System.out.println(colors.toString());
-    System.out.println(colors.get(new ArrayList<>(List.of(0,128,0))));
-    System.out.println(colors.get(new ArrayList<>(List.of(255,255,0))));
+    IO.println(colors.toString());
+    IO.println(colors.get(new ArrayList<>(List.of(0,128,0))));
+    IO.println(colors.get(new ArrayList<>(List.of(255,255,0))));
   }
 }

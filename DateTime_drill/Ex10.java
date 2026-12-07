@@ -9,7 +9,7 @@ public class Ex10 {
     ZonedDateTime los = tokyo.withZoneSameInstant(ZoneId.of("America/Los_Angeles"));
     String s1 = tokyo.format(dtf);
     String s2 = los.format(dtf);
-    System.out.println("東京の日時："+s1);
-    System.out.println("ロサンゼルスの日時："+s2);
+    IO.println("東京の日時："+s1);
+    IO.println("ロサンゼルスの日時："+s2);
   }
 }

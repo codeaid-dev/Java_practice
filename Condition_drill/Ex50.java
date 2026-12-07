@@ -4,6 +4,6 @@ public class Ex50 {
     for (int i=0; i<country.length; i++) {
       country[i] += "スタン";
     }
-    System.out.println(java.util.Arrays.toString(country));
+    IO.println(java.util.Arrays.toString(country));
   }
 }

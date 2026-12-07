@@ -23,9 +23,9 @@ public class UDPClientTimeout {
         socket.send(packet);
         socket.receive(packet);
         data = packet.getData();
-        System.out.println("Reveived: " + new String(data));
+        IO.println("Reveived: " + new String(data));
        } catch (SocketTimeoutException e) {
-        System.out.println("Soket Timeout!!");
+        IO.println("Soket Timeout!!");
         socket.close();    
       }
     }

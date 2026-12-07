@@ -15,7 +15,7 @@ public class Main {
       if (dog != null) {
         dog.bark();
       } else {
-        System.out.println(dogs2[i]+"は見つかりませんでした");
+        IO.println(dogs2[i]+"は見つかりませんでした");
       }
     }
   }

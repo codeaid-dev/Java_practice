@@ -11,6 +11,6 @@ public class Ex25 {
         result.add(c);
       }
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

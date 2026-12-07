@@ -6,6 +6,6 @@ public class SwitchFormula {
       case 6, 7 -> "Weekend";
       default -> "Invalid day";
     };
-    System.out.println(typeOfDay);
+    IO.println(typeOfDay);
   }
 }

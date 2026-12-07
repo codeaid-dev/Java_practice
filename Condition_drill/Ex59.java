@@ -9,6 +9,6 @@ public class Ex52 {
         data2[j][i] = data1[i][j];
       }
     }
-    System.out.println(Arrays.deepToString(data2));
+    IO.println(Arrays.deepToString(data2));
   }
 }

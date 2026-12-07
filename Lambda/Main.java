@@ -9,13 +9,13 @@ public class Main {
     items.add("竹とんぼ");
 
     for (int i = 0; i < items.size(); i++) {
-      System.out.println(items.get(i));
+      IO.println(items.get(i));
     }
 
     for (String item : items) {
-      System.out.println(item);
+      IO.println(item);
     }
 
-    items.forEach((item) -> {System.out.println(item);});
+    items.forEach((item) -> {IO.println(item);});
   }
 }

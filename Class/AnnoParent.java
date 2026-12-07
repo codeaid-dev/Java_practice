@@ -1,6 +1,6 @@
 public class AnnoParent {
   @Deprecated
   public void hoge() {
-    System.out.println("親メソッドです。");
+    IO.println("親メソッドです。");
   }
 }

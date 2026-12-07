@@ -3,11 +3,11 @@ public class Lambda1 {
     // Runnable runnable = new Runnable() {
     //     @Override
     //     public void run() {
-    //         System.out.println("Hello Java");
+    //         IO.println("Hello Java");
     //     }
     // };
     Runnable runnable = () -> {
-      System.out.println("Hello Java");
+      IO.println("Hello Java");
     };
     runnable.run();
   }

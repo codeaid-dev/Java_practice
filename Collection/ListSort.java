@@ -18,9 +18,9 @@ public class ListSort {
     nums2.add(20);
 //    nums2.sort(null);
     nums2.sort(Comparator.naturalOrder());
-    System.out.println("リスト: "+nums2);
+    IO.println("リスト: "+nums2);
     nums2.sort(Comparator.reverseOrder());
-    System.out.println("リスト: "+nums2);
+    IO.println("リスト: "+nums2);
 
     List<ListSort> tl = new ArrayList<>();
     tl.add(new ListSort(50, "Tanaka"));
@@ -32,7 +32,7 @@ public class ListSort {
     tl.add(new ListSort(40, "Nakamura"));
     tl.sort(new TestComp());
     for (ListSort c : tl) {
-      System.out.println(c.getAge()
+      IO.println(c.getAge()
        + "," + c.getName());
     }
   }

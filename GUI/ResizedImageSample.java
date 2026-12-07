@@ -21,7 +21,7 @@ public class ResizedImageSample extends JPanel {
     //     image = ImageIO.read(new File(path));
     //     imgWidth = image.getWidth();
     //     imgHeight = image.getHeight();
-    //     System.out.println("元画像サイズ: 幅=" + imgWidth + ", 高さ=" + imgHeight);
+    //     IO.println("元画像サイズ: 幅=" + imgWidth + ", 高さ=" + imgHeight);
     // } catch (IOException e) {
     //     e.printStackTrace();
     // }

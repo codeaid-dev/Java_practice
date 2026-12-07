@@ -14,6 +14,6 @@ public class Ex46 {
       }
       star += "\n";
     }
-    System.out.print(star);
+    IO.print(star);
   }
 }

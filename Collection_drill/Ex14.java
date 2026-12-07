@@ -7,6 +7,6 @@ public class Ex14 {
     menu.put("coffee",250);
     menu.put("tea",230);
     menu.put("milk",150);
-    System.out.println(menu.containsValue(230));
+    IO.println(menu.containsValue(230));
   }
 }

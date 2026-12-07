@@ -8,8 +8,8 @@ public class Lambda5 {
     names.add("佐藤");
     names.add("鈴木");
     // for (String name : names) {
-    //   System.out.println(name);
+    //   IO.println(name);
     // }
-    names.forEach(name -> System.out.println(name));
+    names.forEach(name -> IO.println(name));
   }
 }

@@ -13,7 +13,7 @@ public class UDPServer {
     String strAddr = packet.getAddress().getHostAddress(); // client IP
     int iPort = packet.getPort(); // client port
 
-    System.out.println("Receiving: " + new String(data) + " (" + packet.getLength() + " bytes)" +" from client at " + strAddr + " on port " + iPort);
+    IO.println("Receiving: " + new String(data) + " (" + packet.getLength() + " bytes)" +" from client at " + strAddr + " on port " + iPort);
 
     packet.setData(data);
     socket.send(packet);

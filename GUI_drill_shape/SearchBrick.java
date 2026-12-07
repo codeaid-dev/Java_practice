@@ -12,7 +12,7 @@ public class SearchBrick extends JPanel {
   
   public SearchBrick() {
     start = System.currentTimeMillis();
-    System.out.println("x: "+atari[0]+" y: "+atari[1]);
+    IO.println("x: "+atari[0]+" y: "+atari[1]);
     setPreferredSize(new Dimension(500, 500));
     addMouseListener(new MouseAdapter() {
       public void mousePressed(MouseEvent e) {

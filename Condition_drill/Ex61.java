@@ -9,6 +9,6 @@ public class Ex61 {
         result[j] += nums[i][j];
       }
     }
-    System.out.println(java.util.Arrays.toString(result));
+    IO.println(java.util.Arrays.toString(result));
   }
 }

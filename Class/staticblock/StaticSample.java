@@ -2,11 +2,11 @@ public class StaticSample {
   static int num; // staticフィールド
   // static初期化ブロック
   static {
-    System.out.println("staticイニシャライザ");
+    IO.println("staticイニシャライザ");
     num = 10;
   }
   public StaticSample() {
-    System.out.println("コンストラクタ: "+num);
+    IO.println("コンストラクタ: "+num);
   }
   public static void main(String[] args) {
     StaticSample s1 = new StaticSample();

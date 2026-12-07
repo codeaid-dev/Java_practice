@@ -1,6 +1,6 @@
 public class Ex28 {
   public static void main(String[] args) {
-    System.out.print("入力>>");
+    IO.print("入力>>");
     String s = new java.util.Scanner(System.in).nextLine();
     String[] nums = s.split(",");
     int max=Integer.parseInt(nums[0]);
@@ -9,6 +9,6 @@ public class Ex28 {
         max = Integer.parseInt(num);
       }
     }
-    System.out.println("最大値は"+max+"です");
+    IO.println("最大値は"+max+"です");
   }
 }

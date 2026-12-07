@@ -3,6 +3,6 @@ public class StrConcat {
     StringBuilder str = new StringBuilder("");
     str.append("aiueo");
     str.append("あいうえお");
-    System.out.println(str.toString());
+    IO.println(str.toString());
   }
 }

@@ -1,6 +1,6 @@
 public class Ex19 {
   public static void main(String[] args) {
-    System.out.print("入力>>");
+    IO.print("入力>>");
     String s = new java.util.Scanner(System.in).nextLine();
     int cnt=0;
     for (int i=0; i<s.length(); i++) {
@@ -16,9 +16,9 @@ public class Ex19 {
       }
     }
     if (cnt>=2) {
-      System.out.println("複数あります");
+      IO.println("複数あります");
     } else {
-      System.out.println("複数ありません");
+      IO.println("複数ありません");
     }
   }
 }

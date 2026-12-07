@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class NumberOfTypes {
   public static void main(String[] args) {
-    System.out.print("入力：");
+    IO.print("入力：");
     Scanner scan = new Scanner(System.in);
     String str = scan.nextLine();
     str = str.trim();
@@ -13,7 +13,7 @@ public class NumberOfTypes {
       count++;
       str = str.replace(w, "");
     }
-    System.out.println("種類数：" + count);
+    IO.println("種類数：" + count);
     scan.close();
   }
 }

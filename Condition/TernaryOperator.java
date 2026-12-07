@@ -7,9 +7,9 @@ public class TernaryOperator {
     } else {
       str = "Goobye, ";
     }
-    System.out.println(str+"everyone.");
+    IO.println(str+"everyone.");
 
     str = val == 0 ? "Morning, " : "Goodbye, ";
-    System.out.println(str+"friends.");
+    IO.println(str+"friends.");
   }
 }

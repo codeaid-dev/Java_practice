@@ -9,7 +9,7 @@ public class Lambda12 {
     scores.put("鈴木", 75);
     scores.replaceAll((name, score) -> score + 10);
     scores.forEach((name, score) ->
-      System.out.println(name + "：" + score)
+      IO.println(name + "：" + score)
     );
   }
 }

@@ -3,7 +3,7 @@ public class Ex1 {
     try {
       int result = 10 / 0;
     } catch (ArithmeticException e) {
-      System.out.println("0で割ることはできません");
+      IO.println("0で割ることはできません");
     }
   }
 }

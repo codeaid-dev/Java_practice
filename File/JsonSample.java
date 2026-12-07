@@ -10,9 +10,9 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
 public class JsonSample {
   public static void main(String[] args) {
     //String script = "{\"Yamada\":\"abcde\"}";
-    System.out.print("ユーザー名 >>");
+    IO.print("ユーザー名 >>");
     String username = new java.util.Scanner(System.in).nextLine();
-    System.out.print("パスワード >>");
+    IO.print("パスワード >>");
     String password = new java.util.Scanner(System.in).nextLine();
 
     ObjectMapper mapper = new ObjectMapper();
@@ -21,7 +21,7 @@ public class JsonSample {
     if (json.exists()) { //ファイルが存在する
       /* try {
         User user = mapper.readValue(script, User.class);
-        System.out.println(user.username);
+        IO.println(user.username);
       } catch (IOException e) {
         e.printStackTrace();
       } */
@@ -31,9 +31,9 @@ public class JsonSample {
         Iterator<String> fieldNames = root.fieldNames();
         while (fieldNames.hasNext()) {
           String fieldName = fieldNames.next();
-          System.out.println(fieldName);
+          IO.println(fieldName);
           JsonNode node = root.get(fieldName);
-          System.out.println(node.toString());
+          IO.println(node.toString());
         }
         ObjectNode onode = root.deepCopy();
         onode.put(username, password);

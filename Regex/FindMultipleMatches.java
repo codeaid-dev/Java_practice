@@ -9,7 +9,7 @@ public class FindMultipleMatches {
       Matcher matcher = pattern.matcher(input);
 
       while (matcher.find()) {
-          System.out.println("Matched: " + matcher.group());
+          IO.println("Matched: " + matcher.group());
       }
   }
 }

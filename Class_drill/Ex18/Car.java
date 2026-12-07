@@ -36,9 +36,9 @@ public class Car extends Vehicle {
   }
   public void showStatus() {
     if (this.speed > 0) {
-      System.out.println("走行中："+"速度="+this.speed+"燃料="+this.fuel);
+      IO.println("走行中："+"速度="+this.speed+"燃料="+this.fuel);
     } else {
-      System.out.println("停止中");
+      IO.println("停止中");
     }
   }
 }

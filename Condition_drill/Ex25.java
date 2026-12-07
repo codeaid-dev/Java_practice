@@ -7,6 +7,6 @@ public class Ex25 {
         count++;
       }
     }
-    System.out.println(count);
+    IO.println(count);
   }
 }

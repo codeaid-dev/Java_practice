@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class CharLine {
   public static void main(String[] args) {
-    System.out.print("入力：");
+    IO.print("入力：");
     Scanner scan = new Scanner(System.in);
     String str = scan.nextLine();
 
@@ -20,7 +20,7 @@ public class CharLine {
       }
       result += "\n";
     }
-    System.out.println(result);
+    IO.println(result);
     scan.close();
   }
 }

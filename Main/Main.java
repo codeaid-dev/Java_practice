@@ -10,16 +10,16 @@ public class Main {
       InputStreamReader isr = new InputStreamReader(System.in);
       BufferedReader br = new BufferedReader(isr);
   
-      System.out.print("Input: ");
+      IO.print("Input: ");
       kb = br.readLine();
       while(!kb.equals("")) {
-        System.out.println(kb);
-        System.out.print("Input: ");
+        IO.println(kb);
+        IO.print("Input: ");
         kb = br.readLine();
       }
-      System.out.println("end of input");
+      IO.println("end of input");
     } catch(IOException e) {
-      System.out.println("error ! " + e.getMessage());
+      IO.println("error ! " + e.getMessage());
     }
   }
 }

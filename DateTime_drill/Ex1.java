@@ -7,8 +7,8 @@ public class Ex1 {
     int month = calendar.get(Calendar.MONTH) + 1; // 月は0から始まるので+1
     int day = calendar.get(Calendar.DAY_OF_MONTH);
 
-    System.out.println("年: " + year);
-    System.out.println("月: " + month);
-    System.out.println("日: " + day);
+    IO.println("年: " + year);
+    IO.println("月: " + month);
+    IO.println("日: " + day);
   }
 }

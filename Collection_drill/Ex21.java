@@ -10,6 +10,6 @@ public class Ex21 {
       nums.add(total);
       total += nums.get(nums.size()-1);
     }
-    System.out.println(nums.toString());
+    IO.println(nums.toString());
   }
 }

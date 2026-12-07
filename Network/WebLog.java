@@ -22,14 +22,14 @@ public class WebLog {
         logtxt[0] = name;
         str = String.join(" ", logtxt);
 
-        System.out.println(str);
+        IO.println(str);
         //pw.println(str);
         str = br.readLine();
       }
       br.close();
       pw.close();
     } catch (IOException e) {
-      System.out.println(e);
+      IO.println(e);
     }
   }
 

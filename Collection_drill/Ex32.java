@@ -4,7 +4,7 @@ import java.util.List;
 
 public class Ex32 {
   public static void main(String[] args) {
-    System.out.print("入力>>");
+    IO.print("入力>>");
     String s = new java.util.Scanner(System.in).nextLine();
     String[] ss = s.split(",");
     String[] left = ss[0].split("");
@@ -13,6 +13,6 @@ public class Ex32 {
     Set<String> right_set = new HashSet<>(List.of(right));//重複を考慮してList.ofを使う
     left_set.retainAll(right_set);
     String result = String.join("", left_set);
-    System.out.println(result);
+    IO.println(result);
   }
 }

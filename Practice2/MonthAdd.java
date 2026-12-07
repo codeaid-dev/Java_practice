@@ -8,11 +8,11 @@ public class MonthAdd {
       for (int j = 1; j <= days[i]; j++) {
         if (months[i] == (j / 10) + j % 10) {
           count++;
-          System.out.printf("%02d/%d%d\n", months[i], (j / 10), (j % 10));
-          //System.out.println(Integer.toString(months[i]) + "/" + Integer.toString(j / 10) + Integer.toString(j % 10));
+          IO.printf("%02d/%d%d\n", months[i], (j / 10), (j % 10));
+          //IO.println(Integer.toString(months[i]) + "/" + Integer.toString(j / 10) + Integer.toString(j % 10));
         }
       }
     }
-    System.out.println("全部で" + Integer.toString(count) + "個\n");
+    IO.println("全部で" + Integer.toString(count) + "個\n");
   }
 }

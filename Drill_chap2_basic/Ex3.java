@@ -1,4 +1,4 @@
 void main() {
   int jp_price = 39980;
-  System.out.println("このゲーム機は日本円で" + jp_price + "円です。\n米ドルでは$"+ jp_price/150+"となります");
+  IO.println("このゲーム機は日本円で" + jp_price + "円です。\n米ドルでは$"+ jp_price/150+"となります");
 }

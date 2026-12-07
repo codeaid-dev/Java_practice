@@ -4,9 +4,9 @@ public class Cat extends Animal{
   }
   @Override
   public void speak() {
-    System.out.println("にゃーにゃー");
+    IO.println("にゃーにゃー");
   }
   public void meow() {
-    System.out.println("にゃーん");
+    IO.println("にゃーん");
   }
 }

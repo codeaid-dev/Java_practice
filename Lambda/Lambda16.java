@@ -13,15 +13,15 @@ public class Lambda16 {
     scores.put("山田", 85);
     scores.put("高橋", 95);
     // ① 全学生の点数を表示
-    System.out.println("【全学生】");
+    IO.println("【全学生】");
     scores.forEach((name, score) ->
-      System.out.println(name + "：" + score + "点")
+      IO.println(name + "：" + score + "点")
     );
     // ② 80点以上の学生を抽出
-    System.out.println("\n【80点以上】");
+    IO.println("\n【80点以上】");
     scores.forEach((name, score) -> {
       if (score >= 80) {
-        System.out.println(name + "：" + score + "点");
+        IO.println(name + "：" + score + "点");
       }
     });
     // ③ 全学生の点数を5点加算
@@ -34,9 +34,9 @@ public class Lambda16 {
       (a, b) -> Integer.compare(b.getValue(),a.getValue())
     );
     // ⑥ 並べ替えた結果を表示
-    System.out.println("\n【加点後・点数順】");
+    IO.println("\n【加点後・点数順】");
     list.forEach(entry ->
-      System.out.println(
+      IO.println(
         entry.getKey() + "：" +
         entry.getValue() + "点"
       )

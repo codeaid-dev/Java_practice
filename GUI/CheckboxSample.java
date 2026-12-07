@@ -20,13 +20,13 @@ public class CheckboxSample extends JFrame {
     ItemListener checkListener = new ItemListener() {
       public void itemStateChanged(ItemEvent e) {
         JCheckBox cb = (JCheckBox) e.getSource();
-        // System.out.println(cb.getText() + " : " + (cb.isSelected() ? "選択" : "解除"));
+        // IO.println(cb.getText() + " : " + (cb.isSelected() ? "選択" : "解除"));
         resultLabel.setText(cb.getText() + " : " + (cb.isSelected() ? "選択" : "解除"));
       }
     };
     // ItemListener checkListener = e -> {
     //   JCheckBox cb = (JCheckBox) e.getSource();
-    //   // System.out.println(cb.getText() + " : " + (cb.isSelected() ? "選択" : "解除"));
+    //   // IO.println(cb.getText() + " : " + (cb.isSelected() ? "選択" : "解除"));
     //   resultLabel.setText(cb.getText() + " : " + (cb.isSelected() ? "選択" : "解除"));
     // };
     check1.addItemListener(checkListener);

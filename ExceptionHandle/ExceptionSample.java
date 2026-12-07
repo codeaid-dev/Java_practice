@@ -5,7 +5,7 @@ public class ExceptionSample {
     try {
       FileReader reader = new FileReader("data.txt");
     } catch (FileNotFoundException e) {
-      System.out.println(e.getMessage());
+      IO.println(e.getMessage());
 //      e.printStackTrace();
     }
   }

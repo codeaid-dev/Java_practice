@@ -19,13 +19,13 @@ public class Ex27 {
           sub_count[j] += matrix[i][j];
       }
       double average = (double) sum / count;
-      System.out.println(person[i]+"さんの合計点: " + sum);
-      System.out.println(person[i]+"さんの平均点: " + average);
+      IO.println(person[i]+"さんの合計点: " + sum);
+      IO.println(person[i]+"さんの平均点: " + average);
     }
     for (int i = 0; i < subject.length; i++) {
       double avr = (double)sub_count[i] / matrix.length;
-      System.out.println(subject[i]+"の合計点: " + sub_count[i]);
-      System.out.println(subject[i]+"の平均点: " + avr);
+      IO.println(subject[i]+"の合計点: " + sub_count[i]);
+      IO.println(subject[i]+"の平均点: " + avr);
     }
   }
 }

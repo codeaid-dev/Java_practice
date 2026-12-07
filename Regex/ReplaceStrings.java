@@ -8,6 +8,6 @@ public class ReplaceStrings {
       Pattern pattern = Pattern.compile(regex);
       Matcher matcher = pattern.matcher(input);
       String result = matcher.replaceAll("yyyy-MM-dd");
-      System.out.println(result);
+      IO.println(result);
   }
 }

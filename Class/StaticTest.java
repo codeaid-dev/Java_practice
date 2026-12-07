@@ -5,9 +5,9 @@ public class StaticTest {
     testCount++;
   }
   public void showCount() {
-    System.out.println(testCount);
+    IO.println(testCount);
   }
   static void foobar() {
-    System.out.println("静的メソッド");
+    IO.println("静的メソッド");
   }
 }

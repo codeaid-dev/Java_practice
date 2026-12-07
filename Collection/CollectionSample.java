@@ -14,11 +14,11 @@ public class CollectionSample {
     arraylist.add("桜");
     arraylist.add("ひまわり");
     arraylist.add("紅葉");
-    System.out.println("ArrayList: "+arraylist.toString());
+    IO.println("ArrayList: "+arraylist.toString());
     linkedlist.add("梅");
     linkedlist.add("コスモス");
     linkedlist.add("銀杏");
-    System.out.println("LinkedList: "+linkedlist.toString());
+    IO.println("LinkedList: "+linkedlist.toString());
 
     String[] foo1 = {"大福", "団子", "まんじゅう", "おはぎ"};
     HashSet<String> hashset = new HashSet<String>();
@@ -27,20 +27,20 @@ public class CollectionSample {
     }
     hashset.add("大福"); // 重複した要素の追加
     hashset.add(null); // nullの追加
-    System.out.println("HashSet: "+hashset.toString());
+    IO.println("HashSet: "+hashset.toString());
     LinkedHashSet<String> linkedhashset = new LinkedHashSet<String>();
     for (int i=0; i<foo1.length; i++) {
       linkedhashset.add(foo1[i]);
     }
     linkedhashset.add("大福"); // 重複した要素の追加
     linkedhashset.add(null); // nullの追加
-    System.out.println("LinkedHashSet: "+linkedhashset.toString());
+    IO.println("LinkedHashSet: "+linkedhashset.toString());
     TreeSet<String> treeset = new TreeSet<String>();
     for (int i=0; i<foo1.length; i++) {
       treeset.add(foo1[i]);
     }
     treeset.add("大福"); // 重複した要素の追加
-    System.out.println("TreeSet: "+treeset.toString());
+    IO.println("TreeSet: "+treeset.toString());
 
     String[] foo2 = {"ケーキ", "プリン", "アイス", "チョコレート"};
     HashMap<String, String> hashmap = new HashMap<String, String>();
@@ -56,8 +56,8 @@ public class CollectionSample {
       linkedhashmap.put(String.valueOf(i+1), foo2[i]);
       treemap.put(String.valueOf(i+1), foo2[i]);
     }*/
-    System.out.println("HashMap: "+hashmap.toString());
-    System.out.println("LinkedHashMap: "+linkedhashmap.toString());
-    System.out.println("TreeMap: "+treemap.toString());
+    IO.println("HashMap: "+hashmap.toString());
+    IO.println("LinkedHashMap: "+linkedhashmap.toString());
+    IO.println("TreeMap: "+treemap.toString());
   }
 }

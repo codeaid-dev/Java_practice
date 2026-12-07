@@ -4,7 +4,7 @@ public class Ex2 {
     try {
         int num = numbers[5];
     } catch (ArrayIndexOutOfBoundsException e) {
-        System.out.println("配列の範囲外です");
+        IO.println("配列の範囲外です");
     }
   }
 }

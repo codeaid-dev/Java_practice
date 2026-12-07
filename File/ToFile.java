@@ -16,7 +16,7 @@ public class ToFile {
       bw.println(str);
       bw.close();
     } catch (IOException e) {
-      System.out.println(e);
+      IO.println(e);
     }
   }
 }

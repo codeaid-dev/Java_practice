@@ -16,10 +16,10 @@ public class WebClient {
 
         WebClient http = new WebClient();
 
-        System.out.println("Testing 1 - Send Http GET request");
+        IO.println("Testing 1 - Send Http GET request");
         http.sendGet();
 
-        //System.out.println("\nTesting 2 - Send Http POST request");
+        //IO.println("\nTesting 2 - Send Http POST request");
         //http.sendPost();
 
     }
@@ -40,8 +40,8 @@ public class WebClient {
         con.setRequestProperty("User-Agent", USER__AGENT);
 
         int responseCode = con.getResponseCode();
-        System.out.println("\nSending 'GET' request to URL : " + url);
-        System.out.println("Response Code : " + responseCode);
+        IO.println("\nSending 'GET' request to URL : " + url);
+        IO.println("Response Code : " + responseCode);
 
         BufferedReader in = new BufferedReader(
                 new InputStreamReader(con.getInputStream()));
@@ -68,7 +68,7 @@ public class WebClient {
         in.close();
 
        //print result
-        //System.out.println(response.toString());
+        //IO.println(response.toString());
 
     }
 
@@ -93,9 +93,9 @@ public class WebClient {
         wr.close();
 
         int responseCode = con.getResponseCode();
-        System.out.println("\nSending 'POST' request to URL : " + url);
-        //System.out.println("Post parameters : " + urlParameters);
-        System.out.println("Response Code : " + responseCode);
+        IO.println("\nSending 'POST' request to URL : " + url);
+        //IO.println("Post parameters : " + urlParameters);
+        IO.println("Response Code : " + responseCode);
 
         BufferedReader in = new BufferedReader(
                 new InputStreamReader(con.getInputStream()));
@@ -108,7 +108,7 @@ public class WebClient {
         in.close();
 
        //print result
-        System.out.println(response.toString());
+        IO.println(response.toString());
 
     }
 

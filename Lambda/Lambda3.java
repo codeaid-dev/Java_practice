@@ -5,7 +5,7 @@ public class Lambda3 {
     Consumer<String> consumer = new Consumer<>() {
       @Override
       public void accept(String name) {
-        System.out.println("こんにちは、" + name + "さん");
+        IO.println("こんにちは、" + name + "さん");
       }
     };
     consumer.accept("田中");

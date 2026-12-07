@@ -16,7 +16,7 @@ public class UDPServerPrefix {
     int iPort = packet.getPort(); // client port
 
     String log = "Receiving: " + new String(data) + " (" + packet.getLength() + " bytes)" +" from client at " + strAddr + " on port " + iPort;
-    System.out.println(log);
+    IO.println(log);
 
     StringBuffer buf = new StringBuffer();
     buf.append(new String(args[2]));
@@ -30,12 +30,12 @@ public class UDPServerPrefix {
       pw.println(log);
       pw.close();
     } catch(IOException e) {
-      System.out.println(e);
+      IO.println(e);
     }
 
     packet.setData(reply);
     socket.send(packet);
-    System.out.println("Send: \"" + nStr + "\" / packet length: " + packet.getLength());
+    IO.println("Send: \"" + nStr + "\" / packet length: " + packet.getLength());
     socket.close();
   }
 }

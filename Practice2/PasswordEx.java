@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class PasswordEx {
   public static void main(String[] args) {
-    System.out.print("パスワード桁数：");
+    IO.print("パスワード桁数：");
     Scanner scan = new Scanner(System.in);
     String str = scan.nextLine();
     str = str.trim();
@@ -12,7 +12,7 @@ public class PasswordEx {
     int ascii_e = 126;
 
     if (wc < 8 || wc > 32) {
-      System.out.println("8~32までの桁数を入力してください");
+      IO.println("8~32までの桁数を入力してください");
       scan.close();
       return;
     }
@@ -27,7 +27,7 @@ public class PasswordEx {
     for (String pass : password) {
       result += pass;
     }
-    System.out.println("password: " + result);
+    IO.println("password: " + result);
     scan.close();
   }
 }

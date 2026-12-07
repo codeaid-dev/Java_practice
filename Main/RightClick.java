@@ -29,7 +29,7 @@ int size = 50;
 		
 		class Mylisn extends MouseAdapter{
 			public void mouseClicked(MouseEvent e) {
-				System.out.println(e.getModifiersEx());
+				IO.println(e.getModifiersEx());
 				if((e.getModifiersEx() & MouseEvent.BUTTON3_DOWN_MASK) 
 						==MouseEvent.BUTTON3_DOWN_MASK) {
 					Graphics g = getGraphics();

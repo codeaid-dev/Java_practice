@@ -45,7 +45,7 @@ public class ListLinks {
     }
 
     private static void print(String msg, Object... args) {
-        System.out.println(String.format(msg, args));
+        IO.println(String.format(msg, args));
     }
 
     private static String trim(String s, int width) {

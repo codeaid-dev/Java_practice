@@ -16,8 +16,8 @@ public class Ex12 {
     person3.put("name","Sato");
     person3.put("saraly","120000");
     emp.put("emp3",person3);
-    System.out.println(emp.toString());
+    IO.println(emp.toString());
     emp.get("emp2").put("salary","150000");
-    System.out.println(emp.toString());
+    IO.println(emp.toString());
   }
 }

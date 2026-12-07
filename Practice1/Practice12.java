@@ -1,6 +1,6 @@
 public class Practice12 {
   public static void main(String[] args) {
-    System.out.print("2022年何月何日？ >>");
+    IO.print("2022年何月何日？ >>");
     String in = new java.util.Scanner(System.in).nextLine();
     String[] ymd = in.split(",");
     int month = Integer.parseInt(ymd[0]);
@@ -17,6 +17,6 @@ public class Practice12 {
       }
     }
     month_length += date;
-    System.out.println("2022年"+month+"月"+date+"日は"+week[month_length%7]+"です");
+    IO.println("2022年"+month+"月"+date+"日は"+week[month_length%7]+"です");
   }
 }

@@ -7,6 +7,6 @@ public class Practice9 {
         count += 1;
       }
     }
-    System.out.println("3~6の数は"+count+"個");
+    IO.println("3~6の数は"+count+"個");
   }
 }

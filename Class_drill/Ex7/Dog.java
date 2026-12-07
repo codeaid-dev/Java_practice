@@ -7,11 +7,11 @@ public class Dog {
     dogCount++;
   }
   public void bark() {
-    System.out.println("ワンワン");
+    IO.println("ワンワン");
   }
   public void bark(int times) {
     for (int i=0; i<times; i++) {
-      System.out.println("ワンワン");
+      IO.println("ワンワン");
     }
   }
   public void setName(String name) {
@@ -34,6 +34,6 @@ public class Dog {
     Dog g1 = new Dog("Jiro");
     Dog g2 = new Dog("Goro");
     Dog g3 = new Dog("Taro");
-    System.out.println("犬は"+Dog.countDog()+"匹");
+    IO.println("犬は"+Dog.countDog()+"匹");
   }
 }

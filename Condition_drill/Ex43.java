@@ -12,9 +12,9 @@ public class Ex43 {
       }
     }
     if (r == 3 || b == 3 || w == 3 || (r == 1 && b == 1 && w == 1)) {
-        System.out.println("赤が"+r+"、青が"+b+"、白が"+w+"で勝ち");
+        IO.println("赤が"+r+"、青が"+b+"、白が"+w+"で勝ち");
     } else {
-        System.out.println("赤が"+r+"、青が"+b+"、白が"+w+"で負け");
+        IO.println("赤が"+r+"、青が"+b+"、白が"+w+"で負け");
     }
   }
 }

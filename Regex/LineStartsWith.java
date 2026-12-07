@@ -9,7 +9,7 @@ public class LineStartsWith {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-      System.out.println("エラー行: " + matcher.group());
+      IO.println("エラー行: " + matcher.group());
     }
   }
 }

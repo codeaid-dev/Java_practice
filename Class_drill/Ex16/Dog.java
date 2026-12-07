@@ -4,6 +4,6 @@ public class Dog {
     this.name = name;
   }
   public void bark() {
-    System.out.println(name + "が吠えています");
+    IO.println(name + "が吠えています");
   }
 }

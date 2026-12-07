@@ -5,12 +5,12 @@ public class Ex1 {
     String input;
     int count = 1;
     do {
-      System.out.print(count + "回目：文字を入力(quitで終了)>");
+      IO.print(count + "回目：文字を入力(quitで終了)>");
       input = new Scanner(System.in).nextLine();
-      System.out.println(input);
+      IO.println(input);
       count++;
     } while (!input.equalsIgnoreCase("quit"));
 
-    System.out.println("終了しました。");
+    IO.println("終了しました。");
   }
 }

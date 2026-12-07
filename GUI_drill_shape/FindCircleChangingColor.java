@@ -22,7 +22,7 @@ public class FindCircleChangingColor extends JPanel {
       }
     }
     start = System.currentTimeMillis();
-    // System.out.println(ATARI);
+    // IO.println(ATARI);
 
     addMouseListener(new MouseAdapter() {
       public void mousePressed(MouseEvent e) {

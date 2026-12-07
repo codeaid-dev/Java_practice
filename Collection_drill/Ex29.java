@@ -10,6 +10,6 @@ public class Ex29 {
       List<String> w = List.of(color[1],color[2]);
       result.put(color[0],w);
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

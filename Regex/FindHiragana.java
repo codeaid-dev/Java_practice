@@ -9,7 +9,7 @@ public class FindHiragana {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-        System.out.println("ひらがな検索: " + matcher.group());
+        IO.println("ひらがな検索: " + matcher.group());
     }
   }
 }

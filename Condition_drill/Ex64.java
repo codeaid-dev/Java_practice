@@ -14,6 +14,6 @@ public class Ex64 {
         }
       }
     }
-    System.out.println(Arrays.toString(data2));
+    IO.println(Arrays.toString(data2));
   }
 }

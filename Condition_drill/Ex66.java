@@ -19,7 +19,7 @@ public class Ex66 {
         }
       }
     }
-    System.out.println(Arrays.toString(data));
-    System.out.println(result);
+    IO.println(Arrays.toString(data));
+    IO.println(result);
   }
 }

@@ -111,8 +111,8 @@ public class SplitTheBill extends JFrame {
         total = 0;
         people = 0;
       }
-      System.out.println("総支払額:"+total);
-      System.out.println("人数:"+people);
+      IO.println("総支払額:"+total);
+      IO.println("人数:"+people);
       int surplus = (total/people)%100; // 100円単位で余りを出す
       num1.setText(Integer.toString(people - 1));
       num3.setText("1");

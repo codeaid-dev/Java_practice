@@ -1,9 +1,9 @@
 public class Ex74 {
   public static void main(String[] args) {
-    System.out.print("母親の遺伝子型 >>");
+    IO.print("母親の遺伝子型 >>");
     String mom = new java.util.Scanner(System.in).nextLine().toUpperCase();
     String[] moms = mom.split("");
-    System.out.print("父親の遺伝子型 >>");
+    IO.print("父親の遺伝子型 >>");
     String dad = new java.util.Scanner(System.in).nextLine().toUpperCase();
     String[] dads = dad.split("");
     String[] child = new String[4];
@@ -43,6 +43,6 @@ public class Ex74 {
       if (blood[j] == null) blood[j] = "";
     }
     String result = String.join("",blood);
-    System.out.println("子の血液型は"+result+"の可能性があります");    
+    IO.println("子の血液型は"+result+"の可能性があります");    
   }
 }

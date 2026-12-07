@@ -12,7 +12,7 @@ public class Ex34 {
             "PC5",Set.of("AMD","NVIDIA","Sillicon Power")));
     for (String key : computers.keySet()) {
       if (!computers.get(key).contains("Intel") && !computers.get(key).contains("Micron")) {
-        System.out.println(key);
+        IO.println(key);
       }
     }
   }

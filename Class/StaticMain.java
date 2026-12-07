@@ -1,6 +1,6 @@
 public class StaticMain {
   public static void main(String[] args) {
-    System.out.println(StaticTest.hoge);
+    IO.println(StaticTest.hoge);
     StaticTest.foobar();
     new StaticTest();
     new StaticTest();

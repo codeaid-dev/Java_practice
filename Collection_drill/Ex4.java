@@ -12,6 +12,6 @@ public class Ex4 {
       w.put(n,n*n);
       result.add(w);
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }

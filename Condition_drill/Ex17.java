@@ -4,8 +4,8 @@ public class Ex17 {
     for (int i=0; i<nums.length; i++) {
       nums[i] = new java.util.Random().nextInt(9)+1;
     }
-    System.out.println(java.util.Arrays.toString(nums));
-    System.out.print("削除する値: ");
+    IO.println(java.util.Arrays.toString(nums));
+    IO.print("削除する値: ");
     int del = new java.util.Scanner(System.in).nextInt();
     int count = 0;
     for (int n : nums) {
@@ -21,6 +21,6 @@ public class Ex17 {
         i++;
       }
     }
-    System.out.println(java.util.Arrays.toString(result));
+    IO.println(java.util.Arrays.toString(result));
   }
 }

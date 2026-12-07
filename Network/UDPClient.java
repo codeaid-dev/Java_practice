@@ -15,13 +15,13 @@ public class UDPClient{
     DatagramPacket packet = new DatagramPacket(sData, sData.length, new InetSocketAddress(host,port)); // UDP送信パケット構築
     packet.setData(sData);
     socket.send(packet);
-    System.out.println("Send: \"" + message + "\" / packet length: " + packet.getLength());
+    IO.println("Send: \"" + message + "\" / packet length: " + packet.getLength());
 
     byte[] rData = new byte[1024];
     packet = new DatagramPacket(rData, rData.length, new InetSocketAddress(host,port)); // UDP受信パケット構築
     socket.receive(packet);
     rData = packet.getData();
-    System.out.println("Reveived: \"" + new String(rData) + "\" / packet length: " + packet.getLength());
+    IO.println("Reveived: \"" + new String(rData) + "\" / packet length: " + packet.getLength());
     socket.close();
   }
 }

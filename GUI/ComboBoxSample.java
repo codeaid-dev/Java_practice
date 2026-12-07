@@ -19,13 +19,13 @@ public class ComboBoxSample extends JFrame {
     // combo.addActionListener(new ActionListener() {
     //   public void actionPerformed(ActionEvent e) {
     //     String selected = (String) combo.getSelectedItem();
-    //     // System.out.println("選択された都市: " + selected);
+    //     // IO.println("選択された都市: " + selected);
     //     resultLabel.setText("選択された都市: " + selected);
     //   }
     // });
     combo.addActionListener(e -> {
       String selected = (String) combo.getSelectedItem();
-      // System.out.println("選択された都市: " + selected);
+      // IO.println("選択された都市: " + selected);
       resultLabel.setText("選択された都市: " + selected);
     });
 

@@ -9,7 +9,7 @@ public class URLExtraction {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-      System.out.println("URL: " + matcher.group());
+      IO.println("URL: " + matcher.group());
     }
   }
 }

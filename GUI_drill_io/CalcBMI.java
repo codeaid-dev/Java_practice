@@ -49,7 +49,7 @@ public class CalcBMI extends JFrame {
           throw new ArithmeticException();
         }
         double bmi = weight / ((height/100)*(height/100));
-        System.out.println("bmi:"+bmi+" weight:"+weight+" height:"+height);
+        IO.println("bmi:"+bmi+" weight:"+weight+" height:"+height);
         // if (Double.isInfinite(bmi) || Double.isNaN(bmi)) {
         //     throw new NumberFormatException();
         // }

@@ -1,6 +1,6 @@
 public class Ex58 {
   public static void main(String[] args) {
-    System.out.print("行と列>>");
+    IO.print("行と列>>");
     String s = new java.util.Scanner(System.in).nextLine();
     String[] nums = s.split(",");
     int row = Integer.parseInt(nums[0]);
@@ -11,6 +11,6 @@ public class Ex58 {
         result[i][j] = 0;
       }
     }
-    System.out.println(java.util.Arrays.deepToString(result));
+    IO.println(java.util.Arrays.deepToString(result));
   }
 }

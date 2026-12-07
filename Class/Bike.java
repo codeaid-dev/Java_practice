@@ -1,9 +1,9 @@
 public class Bike implements Vehicle,Aircraft {
   public void run() {
-    System.out.println("ドッドッドッ");
+    IO.println("ドッドッドッ");
   }
   public void fly() {
-    System.out.println("ブーン");
+    IO.println("ブーン");
   }
   public static void main(String[] args) {
     Bike b = new Bike();

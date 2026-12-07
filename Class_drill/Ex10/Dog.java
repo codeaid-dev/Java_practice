@@ -4,7 +4,7 @@ public class Dog extends Animal {
   }
   @Override
   public void speak() {
-    System.out.println("ワンワン");
+    IO.println("ワンワン");
   }
   public static void main(String[] args) {
     Dog g = new Dog("Jiro");

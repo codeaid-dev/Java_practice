@@ -2,15 +2,15 @@ public class Sura33 {
   public static void main(String[] args) {
     int seibetsu = 0;
     int age = 20;
-    System.out.println("こんにちは。");
+    IO.println("こんにちは。");
     if (seibetsu == 0) {
-      System.out.println("私は男です。");
+      IO.println("私は男です。");
     } else {
-      System.out.println("私は女です。");
+      IO.println("私は女です。");
     }
     if (seibetsu == 0) {
-      System.out.println(age + "歳です。");
+      IO.println(age + "歳です。");
     }
-    System.out.println("よろしくお願いします。");
+    IO.println("よろしくお願いします。");
   }
 }

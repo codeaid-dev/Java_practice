@@ -11,7 +11,7 @@ public class Dobermann extends Dog {
 	}
 	
 	public void showData() {
-		System.out.println("Data of " + breed + " is " + size + ", " + age + " years old and " + color);
+		IO.println("Data of " + breed + " is " + size + ", " + age + " years old and " + color);
 	}
 	
 	public static void main(String[] args) {

@@ -5,7 +5,7 @@ import java.util.stream.Stream;
 
 public class Ex7 {
   public static void main(String[] args) {
-    System.out.print("日時>>");
+    IO.print("日時>>");
     String str = new Scanner(System.in).nextLine();
     String[] work = str.split(",");
     LocalDateTime local = LocalDateTime.of(Integer.parseInt(work[0]),
@@ -23,9 +23,9 @@ public class Ex7 {
     */
     LocalDateTime past = local.minusHours(5);
     DateTimeFormatter dtf = DateTimeFormatter.ofPattern("yyyy年MM月dd日 HH時mm分");
-    System.out.println("5時間前の日時: " + past.format(dtf));
+    IO.println("5時間前の日時: " + past.format(dtf));
     /*
-    System.out.println("5時間前の日時: " +
+    IO.println("5時間前の日時: " +
               past.getYear() + "年" +
               past.getMonthValue() + "月" +
               past.getDayOfMonth() + "日 " +

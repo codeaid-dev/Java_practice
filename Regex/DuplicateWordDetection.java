@@ -9,7 +9,7 @@ public class DuplicateWordDetection {
     Matcher matcher = pattern.matcher(input);
 
     while (matcher.find()) {
-      System.out.println("重複している単語: " + matcher.group(1));
+      IO.println("重複している単語: " + matcher.group(1));
     }
   }
 }

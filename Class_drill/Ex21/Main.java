@@ -11,31 +11,31 @@ public class Main {
         int damage = 0;
         if (rand.nextInt(4) == 1) {
           damage = hero.specialAttack(monster);
-          System.out.println(hero.name + "のスペシャル攻撃！！");
+          IO.println(hero.name + "のスペシャル攻撃！！");
         } else {
           damage = hero.attack(monster);
         }
-        System.out.println(hero.name + "は" + monster.name + "に" + damage + "のダメージを与えた");
+        IO.println(hero.name + "は" + monster.name + "に" + damage + "のダメージを与えた");
         turn = false;
       } else { // Monster turn
         if (monster.hp <= 10) {
           int heal = monster.heal();
-          System.out.println(monster.name + "は" + heal + "回復した");
+          IO.println(monster.name + "は" + heal + "回復した");
         } else {
           int damage = monster.attack(hero);
-          System.out.println(monster.name + "は" + hero.name + "に" + damage + "のダメージを与えた");
+          IO.println(monster.name + "は" + hero.name + "に" + damage + "のダメージを与えた");
         }
         turn = true;
       }
     }
     
     if (hero.hp > 0 && monster.hp <= 0) {
-      System.out.println(hero.name + "は" + monster.name + "をやっつけた");
+      IO.println(hero.name + "は" + monster.name + "をやっつけた");
     } else if (hero.hp <= 0 && monster.hp > 0) {
-      System.out.println(hero.name + "は" + monster.name + "にやられてしまった・・・");
+      IO.println(hero.name + "は" + monster.name + "にやられてしまった・・・");
     } else {
-      System.out.println(monster.name + "は逃げてしまった");
+      IO.println(monster.name + "は逃げてしまった");
     }
-    System.out.println(hero.name + "のHP:" + hero.hp + "\n" + monster.name + "のHP:" + monster.hp);
+    IO.println(hero.name + "のHP:" + hero.hp + "\n" + monster.name + "のHP:" + monster.hp);
   }
 }

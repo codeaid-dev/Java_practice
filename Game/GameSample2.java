@@ -107,7 +107,7 @@ public class GameSample2 extends JPanel implements ActionListener, KeyListener {
   // キーが押されたときの処理
   public void keyPressed(KeyEvent ke) {
     if (ke.getKeyCode() == KeyEvent.VK_S) {  // 「s」キー
-      System.out.println("Sキーが押された");
+      IO.println("Sキーが押された");
     }
   }
   public void keyReleased(KeyEvent ke) {}

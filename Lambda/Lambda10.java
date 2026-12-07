@@ -9,6 +9,6 @@ public class Lambda10 {
     fruits.add("桃");
     fruits.add("ぶどう");
     fruits.removeIf(fruit -> fruit.length() < 3);
-    System.out.println(fruits);
+    IO.println(fruits);
   }
 }

@@ -4,6 +4,6 @@ public class Ex37 {
     int total = java.util.Arrays.stream(nums).sum();
     // int total = java.util.stream.IntStream.of(nums).sum();
     int average = total/nums.length;
-    System.out.println("平均："+average);
+    IO.println("平均："+average);
   }
 }

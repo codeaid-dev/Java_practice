@@ -10,8 +10,8 @@ public class CharMissingTime {
         str += alp[i];
       }
     }
-    System.out.println(str + "\n");
-    System.out.print("抜けているのは？>");
+    IO.println(str + "\n");
+    IO.print("抜けているのは？>");
 
     long start = System.currentTimeMillis();
 
@@ -21,10 +21,10 @@ public class CharMissingTime {
     long end = System.currentTimeMillis();
 
     if (ans.equalsIgnoreCase(alp[hide])) {
-      System.out.println("正解！\n");
-      System.out.println("かかった時間：" + Long.toString((end - start) / 1000) + "秒\n");
+      IO.println("正解！\n");
+      IO.println("かかった時間：" + Long.toString((end - start) / 1000) + "秒\n");
     } else {
-      System.out.println("不正解\n正解は「"+alp[hide]+"」\n");
+      IO.println("不正解\n正解は「"+alp[hide]+"」\n");
     }
 
     scan.close();

@@ -11,7 +11,7 @@ public class Ex71 {
       }
       number++;
     }
-    System.out.println(Arrays.deepToString(data));
+    IO.println(Arrays.deepToString(data));
     int[] cards = new int[5];
     int index1 = 0;
     while (index1 < 5) {
@@ -23,7 +23,7 @@ public class Ex71 {
         index1++;
       }
     }
-//    System.out.println(Arrays.deepToString(data));
-    System.out.println(Arrays.toString(cards));
+//    IO.println(Arrays.deepToString(data));
+    IO.println(Arrays.toString(cards));
   }
 }

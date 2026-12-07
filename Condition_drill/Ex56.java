@@ -11,14 +11,14 @@ public class Ex56 {
         question += alphabet[i];
       }
     }
-    System.out.println(question);
-    System.out.print("抜けているアルファベットは？ ");
+    IO.println(question);
+    IO.print("抜けているアルファベットは？ ");
     String answer = new Scanner(System.in).nextLine();
     if (answer.equals(alphabet[hide])) {
 //    if (answer.equalsIgnoreCase(alphabet[hide])) {
-      System.out.println("正解！");
+      IO.println("正解！");
     } else {
-      System.out.println("不正解：正解は「"+alphabet[hide]+"」");
+      IO.println("不正解：正解は「"+alphabet[hide]+"」");
     }
   }
 }

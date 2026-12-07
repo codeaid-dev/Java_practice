@@ -3,10 +3,10 @@ public class Ferrari extends Car {
     super(type);
   }
   public void run() {
-    System.out.println("ビューン！");
+    IO.println("ビューン！");
   }
   // public void sound() {
-  //   System.out.println("ブルンブルン");
+  //   IO.println("ブルンブルン");
   // }
   public static void main(String[] args) {
     Ferrari f = new Ferrari("スポーツカー");
@@ -14,6 +14,6 @@ public class Ferrari extends Car {
     f.run();
     // Ferrari f2 = (Ferrari)f;
     // f2.sound();
-    System.out.println("車種："+f.type);
+    IO.println("車種："+f.type);
   }
 }

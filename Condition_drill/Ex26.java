@@ -7,6 +7,6 @@ public class Ex26 {
         result += n+" ";
       }
     }
-    System.out.println(result);
+    IO.println(result);
   }
 }

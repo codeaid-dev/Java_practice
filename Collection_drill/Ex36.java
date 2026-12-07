@@ -3,7 +3,7 @@ import java.util.Map;
 
 public class Ex36 {
   public static void main(String[] args) {
-    System.out.print("入力>>");
+    IO.print("入力>>");
     String s = new java.util.Scanner(System.in).nextLine();
     String[] ss = s.split(",");
     Map<Integer,Integer> result = new HashMap<>();
@@ -14,6 +14,6 @@ public class Ex36 {
         result.put(num,value);
       }
     }
-    System.out.println(result.toString());
+    IO.println(result.toString());
   }
 }
