@@ -5,8 +5,7 @@ public class Ex17 {
       nums[i] = new java.util.Random().nextInt(9)+1;
     }
     IO.println(java.util.Arrays.toString(nums));
-    IO.print("削除する値: ");
-    int del = new java.util.Scanner(System.in).nextInt();
+    int del = Integer.parseInt(IO.readln("削除する値: "));
     int count = 0;
     for (int n : nums) {
       if (del == n) {

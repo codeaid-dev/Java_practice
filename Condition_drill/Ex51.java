@@ -4,8 +4,7 @@ public class Ex51 {
     for (int i=0; i<nums.length; i++) {
       nums[i] = new java.util.Random().nextInt(15)+1;
     }
-    IO.print("入力>>");
-    int num = new java.util.Scanner(System.in).nextInt();
+    int num = Integer.parseInt(IO.readln("入力>>"));
     boolean exist=false;
     for (int n : nums) {
       if (n == num) {

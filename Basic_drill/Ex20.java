@@ -1,7 +1,6 @@
 public class Ex20 {
   public static void main(String[] args) {
-    IO.print("入力 >>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力 >>");
     String r = s.substring(0,s.length()/2);
     String l = s.substring(s.length()/2);
     int rn = Integer.parseInt(r);

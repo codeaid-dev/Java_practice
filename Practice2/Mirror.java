@@ -1,9 +1,6 @@
-import java.util.Scanner;
-
 public class Mirror {
   public static void main(String[] args) {
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
+    String str = IO.readln(">>");
     str = str.trim();
 
     String result = "";
@@ -15,6 +12,5 @@ public class Mirror {
       }
     }
     IO.println(result);
-    scan.close();
   }
 }

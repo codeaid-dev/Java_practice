@@ -1,7 +1,6 @@
 public class Ex37 {
   public static void main(String[] args) {
-    IO.print("入力 >>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力 >>");
     int total=0;
     for (int i=1; i<=3; i++) {
       String work = "";

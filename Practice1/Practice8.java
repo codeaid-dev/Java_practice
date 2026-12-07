@@ -1,7 +1,6 @@
 public class Practice8 {
   public static void main(String[] args) {
-    IO.print("行列数 >>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("行列数 >>");
     String[] rc = s.split(",");
     String res = "";
     for (int i=0; i<Integer.parseInt(rc[0]); i++) {

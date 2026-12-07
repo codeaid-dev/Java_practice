@@ -8,14 +8,11 @@ public class Ex16 {
     samp.put("foo",300);
     samp.put("bar",120);
     IO.println(samp.toString());
-    IO.print("追加key>>");
-    String key = new java.util.Scanner(System.in).nextLine();
-    IO.print("追加value>>");
-    Integer value  = new java.util.Scanner(System.in).nextInt();
+    String key = IO.readln("追加key>>");
+    Integer value  = Integer.parseInt(IO.readln("追加value>>"));
     samp.put(key,value);
     IO.println(samp.toString());
-    IO.print("削除key>>");
-    key = new java.util.Scanner(System.in).nextLine();
+    key = IO.readln("削除key>>");
     samp.remove(key);
     IO.println(samp.toString());
   }

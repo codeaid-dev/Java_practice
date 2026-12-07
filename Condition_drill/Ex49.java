@@ -1,7 +1,6 @@
 public class Ex49 {
   public static void main(String[] args) {
-    IO.print(">>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln(">>");
     boolean flag = false;
     String result = "";
     for (int i=0; i<s.length(); i++) {

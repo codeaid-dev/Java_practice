@@ -1,12 +1,10 @@
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.Scanner;
 import java.util.stream.Stream;
 
 public class Ex7 {
   public static void main(String[] args) {
-    IO.print("日時>>");
-    String str = new Scanner(System.in).nextLine();
+    String str = IO.readln("日時>>");
     String[] work = str.split(",");
     LocalDateTime local = LocalDateTime.of(Integer.parseInt(work[0]),
                           Integer.parseInt(work[1]),

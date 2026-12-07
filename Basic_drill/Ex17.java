@@ -1,7 +1,6 @@
 public class Ex17 {
   public static void main(String[] args) {
-    IO.print("金額 >>");
-    int price = new java.util.Scanner(System.in).nextInt();
+    int price = Integer.parseInt(IO.readln("金額 >>"));
     IO.println("10000円札は"+price/10000+"枚");
     price -= price/10000*10000;
     IO.println("5000円札は"+price/5000+"枚");

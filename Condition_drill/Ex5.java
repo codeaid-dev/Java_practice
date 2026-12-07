@@ -1,9 +1,7 @@
 public class Ex5 {
   public static void main(String[] args) {
-    IO.print("入力1 >>");
-    String s1 = new java.util.Scanner(System.in).nextLine();
-    IO.print("入力2 >>");
-    String s2 = new java.util.Scanner(System.in).nextLine();
+    String s1 = IO.readln("入力1 >>");
+    String s2 = IO.readln("入力2 >>");
     if (s1.equalsIgnoreCase(s2)) {
       IO.println("同じです");
     } else {

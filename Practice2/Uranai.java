@@ -1,10 +1,6 @@
-import java.util.Scanner;
-
 public class Uranai {
   public static void main(String[] args) {
-    IO.print("ENTER:占う　END:終了>");
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
+    String str = IO.readln("ENTER:占う　END:終了>");
 
     while (!str.equals("END")) {
       int r = new java.util.Random().nextInt(100);
@@ -17,10 +13,7 @@ public class Uranai {
       } else {
         IO.println("ちょっといいことあるかも。中吉です。");
       }
-      IO.print("ENTER:占う　END:終了>");
-      str = scan.nextLine();
+      str = IO.readln("ENTER:占う　END:終了>");
     }
-
-    scan.close();
   }
 }

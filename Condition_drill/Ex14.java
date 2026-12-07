@@ -2,8 +2,7 @@ public class Ex14 {
   public static void main(String[] args) {
     int total=0,cnt=0,num=0;
     do {
-      IO.print("入力>>");
-      num = new java.util.Scanner(System.in).nextInt();
+      num = Integer.parseInt(IO.readln("入力>>"));
       total += num;
       if (num != 0) cnt++;
     } while (num != 0);

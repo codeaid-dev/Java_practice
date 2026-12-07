@@ -1,12 +1,10 @@
 import java.util.Random;
-import java.util.Scanner;
 
 public class Ex73 {
   public static void main(String[] args) {
     int result = 0;
     for (int i=1; i<=3; i++) {
-      IO.print(i + "回目：");
-      new Scanner(System.in).nextLine();
+      IO.readln(i + "回目：");
       result += slot();
     }
     IO.println("合計：" + result);

@@ -1,7 +1,6 @@
 public class Ex19 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力>>");
     int cnt=0;
     for (int i=0; i<s.length(); i++) {
       char c = s.charAt(i);

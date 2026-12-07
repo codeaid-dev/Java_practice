@@ -1,7 +1,6 @@
 public class Practice2 {
   public static void main(String[] args) {
-    IO.print("入力 >>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力 >>");
     if (s.equals("雨")) {
       IO.println("傘をさす");
     } else if (s.equals("晴れ")) {

@@ -1,10 +1,8 @@
 public class Ex74 {
   public static void main(String[] args) {
-    IO.print("母親の遺伝子型 >>");
-    String mom = new java.util.Scanner(System.in).nextLine().toUpperCase();
+    String mom = IO.readln("母親の遺伝子型 >>").toUpperCase();
     String[] moms = mom.split("");
-    IO.print("父親の遺伝子型 >>");
-    String dad = new java.util.Scanner(System.in).nextLine().toUpperCase();
+    String dad = IO.readln("父親の遺伝子型 >>").toUpperCase();
     String[] dads = dad.split("");
     String[] child = new String[4];
     int i=0;

@@ -1,11 +1,8 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class PasswordEx {
   public static void main(String[] args) {
-    IO.print("パスワード桁数：");
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
+    String str = IO.readln("パスワード桁数：");
     str = str.trim();
     int wc = Integer.parseInt(str);
     int ascii_s = 33;
@@ -13,7 +10,6 @@ public class PasswordEx {
 
     if (wc < 8 || wc > 32) {
       IO.println("8~32までの桁数を入力してください");
-      scan.close();
       return;
     }
 
@@ -28,6 +24,5 @@ public class PasswordEx {
       result += pass;
     }
     IO.println("password: " + result);
-    scan.close();
   }
 }

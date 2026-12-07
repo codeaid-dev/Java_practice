@@ -1,10 +1,6 @@
-import java.util.Scanner;
-
 public class NumberOfTypes {
   public static void main(String[] args) {
-    IO.print("入力：");
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
+    String str = IO.readln("入力：");
     str = str.trim();
 
     int count = 0;
@@ -14,6 +10,5 @@ public class NumberOfTypes {
       str = str.replace(w, "");
     }
     IO.println("種類数：" + count);
-    scan.close();
   }
 }

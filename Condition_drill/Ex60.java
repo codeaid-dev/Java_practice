@@ -1,7 +1,6 @@
 public class Ex60 {
   public static void main(String[] args) {
-    IO.print("横幅と縦幅：");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("横幅と縦幅：");
     String[] ss = s.split(",");
     int yoko = Integer.parseInt(ss[0]);
     int tate = Integer.parseInt(ss[1]);

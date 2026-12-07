@@ -6,8 +6,7 @@ import java.util.List;
 
 public class Ex27 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力>>");
     List<String> ss = List.of(s.split(""));
     Set<String> set = new HashSet<>(ss);
     Map<String,Integer> result = new HashMap<>();

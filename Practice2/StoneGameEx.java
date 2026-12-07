@@ -1,13 +1,9 @@
-import java.util.Scanner;
-
 public class StoneGameEx {
   public static void main(String[] args) {
-    Scanner scan = new Scanner(System.in);
     int max = 0;
     // 最初に取っていく石の数を入力する
     while (max < 10) {
-      IO.println("石の数を入力してください（10個以上)：");
-      String str = scan.nextLine();
+      String str = IO.readln("石の数を入力してください（10個以上)：");
       str = str.trim();
       max = Integer.parseInt(str);
     }
@@ -39,8 +35,7 @@ public class StoneGameEx {
         IO.println("あなたの番です");
         int p2 = 0;
         while (p2 < 1 || p2 > 3) {
-          IO.println("いくつ取りますか？（1〜3個）");
-          String str = scan.nextLine();
+          String str = IO.readln("いくつ取りますか？（1〜3個）");
           str = str.trim();
           p2 = Integer.parseInt(str);
         }
@@ -59,6 +54,5 @@ public class StoneGameEx {
     } else if (max < 1 && turn == 2) {
       IO.println("コンピューターの反則負けです");
     }
-    scan.close();
   }
 }

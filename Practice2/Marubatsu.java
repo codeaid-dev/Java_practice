@@ -1,10 +1,6 @@
-import java.util.Scanner;
-
 public class Marubatsu {
   public static void main(String[] args) {
-    IO.print("横数と縦数：");
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
+    String str = IO.readln("横数と縦数：");
     String[] size = str.split(",", 0);
     int width = Integer.parseInt(size[0]);
     int height = Integer.parseInt(size[1]);
@@ -23,6 +19,5 @@ public class Marubatsu {
       }
       IO.println(ch);
     }
-    scan.close();
   }
 }

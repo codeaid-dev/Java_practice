@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class CharMissingTime {
   public static void main(String[] args) {
     String alp[] = {"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z",};
@@ -11,12 +9,8 @@ public class CharMissingTime {
       }
     }
     IO.println(str + "\n");
-    IO.print("抜けているのは？>");
-
     long start = System.currentTimeMillis();
-
-    Scanner scan = new Scanner(System.in);
-    String ans = scan.nextLine();
+    String ans = IO.readln("抜けているのは？>");
 
     long end = System.currentTimeMillis();
 
@@ -26,7 +20,5 @@ public class CharMissingTime {
     } else {
       IO.println("不正解\n正解は「"+alp[hide]+"」\n");
     }
-
-    scan.close();
   }
 }

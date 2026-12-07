@@ -7,8 +7,7 @@ public class Ex52 {
       uranai[i] = uranai[r];
       uranai[r] = w;
     }
-    IO.print("0~3を選択>>");
-    int u = new java.util.Scanner(System.in).nextInt();
+    int u = Integer.parseInt(IO.readln("0~3を選択>>"));
     if (u >= 0 && u <= 3) {
       IO.println(uranai[u]);
     } else {

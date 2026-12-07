@@ -1,18 +1,14 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Password {
   public static void main(String[] args) {
-    IO.print("パスワード桁数：");
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
+    String str = IO.readln("パスワード桁数：");
     str = str.trim();
     int wc = Integer.parseInt(str);
     String[] ascii = {"a", "b", "c", "d", "E", "F", "G", "H", "0", "1", "2", "3", "4", "!", "@", "#", "$", "%"};
 
     if (wc < 4 || wc > 16) {
       IO.println("4~16までの桁数を入力してください");
-      scan.close();
       return;
     }
 
@@ -27,6 +23,5 @@ public class Password {
       result += pass;
     }
     IO.println("password: " + result);
-    scan.close();
   }
 }

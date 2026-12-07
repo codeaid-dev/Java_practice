@@ -1,11 +1,6 @@
-import java.util.Scanner;
-
 public class CharLine {
   public static void main(String[] args) {
-    IO.print("入力：");
-    Scanner scan = new Scanner(System.in);
-    String str = scan.nextLine();
-
+    String str = IO.readln("入力：");
     String[] nums = str.split(",");
     String result = "";
     for (String num : nums) {
@@ -21,6 +16,5 @@ public class CharLine {
       result += "\n";
     }
     IO.println(result);
-    scan.close();
   }
 }

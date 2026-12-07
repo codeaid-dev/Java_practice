@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class Main {
   void main() {
     String str = IO.readln("入力 >>");

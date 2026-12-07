@@ -5,10 +5,8 @@ import java.security.NoSuchAlgorithmException;
 public class HashSample {
   private static final String SALT = "E2k6h:Z5xp%@0?PEongh@:@mkHc>wS;G";
   public static void main(String[] args) {
-    IO.print("データ1：");
-    String s1 = new java.util.Scanner(System.in).nextLine();
-    IO.print("データ2：");
-    String s2 = new java.util.Scanner(System.in).nextLine();
+    String s1 = IO.readln("データ1：");
+    String s2 = IO.readln("データ2：");
 
     String res1 = hash(s1+SALT);
     IO.println(res1);

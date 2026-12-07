@@ -1,9 +1,7 @@
 public class Ex35 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String s1 = new java.util.Scanner(System.in).nextLine();
-    IO.print("並び方>>");
-    String[] s2 = new java.util.Scanner(System.in).nextLine().split("x");
+    String s1 = IO.readln("入力>>");
+    String[] s2 = IO.readln("並び方>>").split("x");
     int yoko = Integer.parseInt(s2[0]);
     int tate = Integer.parseInt(s2[1]);
     if (s1.length() >= yoko*tate) {

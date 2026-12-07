@@ -9,8 +9,7 @@ public class Ex11 {
     }
     long start = System.currentTimeMillis();
     IO.println(question);
-    IO.print("入力 >>");
-    String answer = new java.util.Scanner(System.in).nextLine();
+    String answer = IO.readln("入力 >>");
     if (answer.equals(question)) {
       long end = System.currentTimeMillis();
       IO.println("正解です：かかった時間は" + ((double)(end - start)/1000) + "秒でした");

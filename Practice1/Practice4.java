@@ -1,7 +1,6 @@
 public class Practice4 {
   public static void main(String[] args) {
-    IO.print("年齢 >>");
-    int age = new java.util.Scanner(System.in).nextInt();
+    int age = Integer.parseInt(IO.readln("年齢 >>"));
     if (age < 20) {
       if (age >= 1 && age <= 6) {
         IO.println("幼児");

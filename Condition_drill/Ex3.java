@@ -1,9 +1,6 @@
-import java.util.Scanner;
-
 public class Ex3 {
   public static void main(String[] args) {
-    IO.print("月を入力：");
-    int month = new Scanner(System.in).nextInt();
+    int month = Integer.parseInt(IO.readln("月を入力："));
     switch (month) {
       case 3,4,5 -> {
         IO.println("春です");

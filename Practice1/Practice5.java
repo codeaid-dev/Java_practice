@@ -1,11 +1,7 @@
 public class Practice5 {
   public static void main(String[] args) {
-    IO.print("文字列入力 >>");
-    String s1 = new java.util.Scanner(System.in).nextLine();
-//    String s1 = new java.util.Scanner(System.in, "Shift-JIS").nextLine(); //for 
-    IO.print("数える文字列 >>");
-    String s2 = new java.util.Scanner(System.in).nextLine();
-//    String s2 = new java.util.Scanner(System.in, "Shift-JIS").nextLine(); //for 
+    String s1 = IO.readln("文字列入力 >>");
+    String s2 = IO.readln("数える文字列 >>");
     int count = 0;
     int res = s1.indexOf(s2);
     while (res != -1) {

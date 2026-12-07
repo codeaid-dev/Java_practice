@@ -5,8 +5,7 @@ import java.util.Set;
 
 public class Ex9 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力>>");
     String[] ss = s.split("");
     // Set<String> set = new HashSet<>(Arrays.asList(ss));
     Set<String> set = new HashSet<>(List.of(ss));

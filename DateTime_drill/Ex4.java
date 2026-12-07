@@ -1,15 +1,11 @@
 import java.util.Calendar;
-import java.util.Scanner;
 
 public class Ex4 {
   public static void main(String[] args) {
-    Scanner scanner = new Scanner(System.in);
-    IO.print("年を入力してください: ");
-    int year = scanner.nextInt();
-    IO.print("月を入力してください: ");
-    int month = scanner.nextInt(); // 1月=1, 2月=2...
-    IO.print("日を入力してください: ");
-    int day = scanner.nextInt();
+    int year = Integer.parseInt(IO.readln("年を入力してください: "));
+    // 1月=1, 2月=2...
+    int month = Integer.parseInt(IO.readln("月を入力してください: "));
+    int day = Integer.parseInt(IO.readln("日を入力してください: "));
     Calendar calendar = Calendar.getInstance();
     calendar.set(year, month - 1, day); // 月は0から始まる
     calendar.add(Calendar.DAY_OF_MONTH, 1);

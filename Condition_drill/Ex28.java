@@ -1,7 +1,6 @@
 public class Ex28 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("入力>>");
     String[] nums = s.split(",");
     int max=Integer.parseInt(nums[0]);
     for (String num : nums) {

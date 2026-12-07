@@ -1,7 +1,5 @@
-import java.awt.List;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Scanner;
 
 public class HitAndBlow {
   public static void main(String[] args) {
@@ -19,7 +17,6 @@ public class HitAndBlow {
       target += Integer.toString(n);
     }
 
-    Scanner scan = new Scanner(System.in);
     while (true) {
       String num = "";
       ArrayList<Integer> nums = new ArrayList<Integer>();
@@ -28,8 +25,7 @@ public class HitAndBlow {
       int blow = 0;
       // 4桁の入力を求める
       while(num.length() != 4) {
-        IO.println("数字入力（4桁）：");
-        String str = scan.nextLine();
+        String str = IO.readln("数字入力（4桁）：");
         num = str.trim();
       }
       for (int i = 0; i < num.length(); i++) {
@@ -67,6 +63,5 @@ public class HitAndBlow {
       }
     }
     IO.println("ターゲット："+target);
-    scan.close();
   }
 }

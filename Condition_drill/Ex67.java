@@ -1,12 +1,10 @@
 import java.util.Random;
-import java.util.Scanner;
 
 public class Ex67 {
   public static void main(String[] args) {
     int wc = 0;
     while (true) {
-      IO.print("パスワード桁数：");
-      wc = new Scanner(System.in).nextInt();
+      wc = Integer.parseInt(IO.readln("パスワード桁数："));
       if (wc < 4 || wc > 16) {
         IO.println("4~16までの桁数を入力してください");
         continue;

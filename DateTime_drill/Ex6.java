@@ -1,13 +1,10 @@
 import java.time.LocalDate;
 import java.time.Period;
-import java.util.Scanner;
 
 public class Ex6 {
   public static void main(String[] args) {
-    IO.print("日付1>>");
-    String str1 = new Scanner(System.in).nextLine();
-    IO.print("日付2>>");
-    String str2 = new Scanner(System.in).nextLine();
+    String str1 = IO.readln("日付1>>");
+    String str2 = IO.readln("日付2>>");
     LocalDate local1 = LocalDate.parse(str1);
     LocalDate local2 = LocalDate.parse(str2);
     Period period = Period.between(local1, local2);

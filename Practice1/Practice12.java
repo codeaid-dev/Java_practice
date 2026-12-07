@@ -1,7 +1,6 @@
 public class Practice12 {
   public static void main(String[] args) {
-    IO.print("2022年何月何日？ >>");
-    String in = new java.util.Scanner(System.in).nextLine();
+    String in = IO.readln("2022年何月何日？ >>");
     String[] ymd = in.split(",");
     int month = Integer.parseInt(ymd[0]);
     int date = Integer.parseInt(ymd[1]);

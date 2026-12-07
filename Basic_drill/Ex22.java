@@ -1,7 +1,6 @@
 public class Ex22 {
   public static void main(String[] args) {
-    IO.print("入力 >>");
-    String[] t = new java.util.Scanner(System.in).nextLine().split(",");
+    String[] t = IO.readln("入力 >>").split(",");
     int hour = Integer.parseInt(t[0]);
     int minutes = Integer.parseInt(t[1]);
     minutes += 5;

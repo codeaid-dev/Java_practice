@@ -12,11 +12,8 @@ public class HitAndBlow2 {
     }
     IO.println(numbers); // デバッグ用
 
-    Scanner sc = new Scanner(System.in);
-
     while (true) {
-      IO.print(">> ");
-      String[] str = sc.nextLine().split(",");
+      String[] str = IO.readln(">> ").split(",");
       if (str.length != 3) {
         IO.println("3つの数字をカンマ区切りで入力してください。");
         continue;
@@ -62,6 +59,5 @@ public class HitAndBlow2 {
         IO.println("✅ 完全一致: " + correct + " 個, 🔄 部分一致: " + partial + " 個");
       }
     }
-    sc.close();
   }
 }

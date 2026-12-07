@@ -1,11 +1,9 @@
 import java.util.regex.Pattern;
 import java.util.regex.Matcher;
-import java.util.Scanner;
 
 public class Ex15 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String input = new Scanner(System.in).nextLine();
+    String input = IO.readln("入力>>");
     String regex = "\\d{1,3}(\\.\\d{1,3}){3}";
     Pattern pattern = Pattern.compile(regex);
     Matcher matcher = pattern.matcher(input);

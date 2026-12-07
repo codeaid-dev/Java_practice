@@ -1,12 +1,10 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Ex40 {
   public static void main(String[] args) {
     int wc = 0;
     while (true) {
-      IO.print("パスワード桁数：");
-      wc = new Scanner(System.in).nextInt();
+      wc = Integer.parseInt(IO.readln("パスワード桁数："));
       if (wc >= 8 && wc <= 32) {
         break;
       } else {

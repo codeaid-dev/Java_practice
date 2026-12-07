@@ -1,11 +1,8 @@
 public class Ex6 {
   public static void main(String[] args) {
-    IO.print("所持金 >>");
-    int m = new java.util.Scanner(System.in).nextInt();
-    IO.print("借りられる金額 >>");
-    int f = new java.util.Scanner(System.in).nextInt();
-    IO.print("本の値段 >>");
-    int b = new java.util.Scanner(System.in).nextInt();
+    int m = Integer.parseInt(IO.readln("所持金 >>"));
+    int f = Integer.parseInt(IO.readln("借りられる金額 >>"));
+    int b = Integer.parseInt(IO.readln("本の値段 >>"));
     if (m+f < b) {
       IO.println("購入できません");
     } else if (m >= b) {

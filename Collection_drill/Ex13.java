@@ -19,10 +19,8 @@ public class Ex13 {
     meal.put("昼食","パスタ");
     meal.put("夕食","アクアパッツァ");
     info.put("佐藤",meal);
-    IO.print("名前は？");
-    String name = new java.util.Scanner(System.in).nextLine();
-    IO.print("どの食事？");
-    String eat = new java.util.Scanner(System.in).nextLine();
+    String name = IO.readln("名前は？");
+    String eat = IO.readln("どの食事？");
     IO.println(name+"さんの"+eat+"は"+info.get(name).get(eat)+"です");
   }
 }

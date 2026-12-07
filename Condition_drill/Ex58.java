@@ -1,7 +1,6 @@
 public class Ex58 {
   public static void main(String[] args) {
-    IO.print("行と列>>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("行と列>>");
     String[] nums = s.split(",");
     int row = Integer.parseInt(nums[0]);
     int col = Integer.parseInt(nums[1]);

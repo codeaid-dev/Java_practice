@@ -1,5 +1,4 @@
 import java.util.Random;
-import java.util.Scanner;
 
 public class Ex56 {
   public static void main(String[] args) {
@@ -12,8 +11,7 @@ public class Ex56 {
       }
     }
     IO.println(question);
-    IO.print("抜けているアルファベットは？ ");
-    String answer = new Scanner(System.in).nextLine();
+    String answer = IO.readln("抜けているアルファベットは？ ");
     if (answer.equals(alphabet[hide])) {
 //    if (answer.equalsIgnoreCase(alphabet[hide])) {
       IO.println("正解！");

@@ -1,8 +1,6 @@
-import java.util.Scanner;
 public class Ex7 {
   public static void main(String[] args) {
-    IO.print("入力>>");
-    String str = new Scanner(System.in).nextLine();
+    String str = IO.readln("入力>>");
     if (str.matches("\\S*")) {
       if (str.length() == 0) {
         IO.println("空です");

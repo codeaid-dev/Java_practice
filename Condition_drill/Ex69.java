@@ -1,8 +1,7 @@
 public class Ex69 {
   public static void main(String[] args) {
     String[] week = {"日曜日","月曜日","火曜日","水曜日","木曜日","金曜日","土曜日"};
-    IO.print("年月日 >>");
-    String[] ymd = new java.util.Scanner(System.in).nextLine().split(",");
+    String[] ymd = IO.readln("年月日 >>").split(",");
     int year = Integer.parseInt(ymd[0]);
     int month = Integer.parseInt(ymd[1]);
     int date = Integer.parseInt(ymd[2]);

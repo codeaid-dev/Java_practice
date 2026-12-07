@@ -32,8 +32,7 @@ public class Ex41 {
     accounts.put("class3",contents);
 
     IO.println(accounts.toString());
-    IO.print(">>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln(">>");
     List<String> res_class = new ArrayList<>();
     boolean output = false;
     for (String key : accounts.keySet()) {

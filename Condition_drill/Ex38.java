@@ -1,7 +1,6 @@
 public class Ex38 {
   public static void main(String[] args) {
-    IO.print("入力 >>");
-    String[] s = new java.util.Scanner(System.in).nextLine().split(",");
+    String[] s = IO.readln("入力 >>").split(",");
     String str = s[0];
     int step = Integer.parseInt(s[1]);
     String result = "";

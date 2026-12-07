@@ -1,7 +1,6 @@
 public class Ex44 {
   public static void main(String[] args) {
-    IO.print("メール>>");
-    String s = new java.util.Scanner(System.in).nextLine();
+    String s = IO.readln("メール>>");
     int index = s.indexOf("@");
     if (index != -1) {
       String check = s.substring(index);

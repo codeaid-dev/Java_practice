@@ -1,9 +1,6 @@
-import java.util.Scanner;
-
 public class Ex75 {
   public static void main(String[] args) {
-    IO.print("入力 >>");
-    int num = new Scanner(System.in).nextInt();
+    int num = Integer.parseInt(IO.readln("入力 >>"));
     String calc = "";
     while (num != 1) {
       int res = 0;
