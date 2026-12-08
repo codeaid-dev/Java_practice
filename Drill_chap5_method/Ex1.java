@@ -1,7 +1,7 @@
-void main() {
+public static void main() {
   printHello();
 }
 
-public static void printHello() {
+public void printHello() {
   IO.println("Hello, World!");
 }
