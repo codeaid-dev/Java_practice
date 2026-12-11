@@ -1,0 +1,14 @@
+void main() {
+  try {
+    int num = divide(10,2);
+    IO.println("割り算の結果：" + num);
+  } catch(ArithmeticException e) {
+    IO.println("割り算処理で例外が発生しました");
+  } finally {
+    IO.println("処理が完了しました");
+  }
+}
+
+public static int divide(int a, int b) throws ArithmeticException {
+  return a / b;
+}

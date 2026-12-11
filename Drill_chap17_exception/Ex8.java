@@ -1,0 +1,16 @@
+void main() {
+  int[] source = {1,2,3};
+  IO.println("処理前："+java.util.Arrays.toString(source));
+  try {
+    setValue(source, 3);
+  } catch(IllegalArgumentException e) {
+    IO.println(e.getMessage());
+  }
+  IO.println("処理後："+java.util.Arrays.toString(source));
+}
+
+public static void setValue(int[] array, int index) {
+  if (index < 0 || index > array.length-1)
+    throw new IllegalArgumentException("引数が間違ってます");
+  array[index] *= 2;
+}
